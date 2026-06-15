@@ -1,0 +1,3132 @@
+{
+  "dataset_type": "synthetic_hackathon_demo",
+  "disclaimer": "All route risk levels and penalties are fictional and created only for software testing and hackathon demonstration. They are not official or real-world safety ratings.",
+  "route_count": 120,
+  "cities_covered": 52,
+  "routes": [
+    {
+      "source": "Srinagar",
+      "destination": "Chandigarh",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 3
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 2
+        },
+        "Cab": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 9
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Jaipur",
+      "destination": "Warangal",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 1
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 8
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 10
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 17
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Mumbai",
+      "destination": "Jammu",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 3
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 5
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 11
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 16
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 1
+        }
+      }
+    },
+    {
+      "source": "Amritsar",
+      "destination": "Tiruchirappalli",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 8
+        },
+        "Cab": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 18
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 2
+        }
+      }
+    },
+    {
+      "source": "Chandigarh",
+      "destination": "Patna",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 0
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 7
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 8
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 18
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 1
+        }
+      }
+    },
+    {
+      "source": "Bhubaneswar",
+      "destination": "Mangalore",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 0
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 10
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 10
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 1
+        }
+      }
+    },
+    {
+      "source": "Lucknow",
+      "destination": "Shimla",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 0
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 7
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 8
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 16
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Jaipur",
+      "destination": "Chennai",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 2
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 8
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 18
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 2
+        }
+      }
+    },
+    {
+      "source": "Tirupati",
+      "destination": "Srinagar",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 3
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 6
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 13
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Pune",
+      "destination": "Varanasi",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 8
+        },
+        "Cab": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 17
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 1
+        }
+      }
+    },
+    {
+      "source": "Agra",
+      "destination": "Rajkot",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 3
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 2
+        },
+        "Cab": {
+          "risk_level": "LOW",
+          "penalty": 5
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 13
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 1
+        }
+      }
+    },
+    {
+      "source": "Madurai",
+      "destination": "Nagpur",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 1
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 2
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 7
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 17
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Bangalore",
+      "destination": "Nashik",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 0
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 7
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 11
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 9
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 2
+        }
+      }
+    },
+    {
+      "source": "Bangalore",
+      "destination": "Chandigarh",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 1
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 3
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 11
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 16
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Ahmedabad",
+      "destination": "Dehradun",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 2
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 6
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 10
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 11
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 2
+        }
+      }
+    },
+    {
+      "source": "Bhubaneswar",
+      "destination": "Kanpur",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 1
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 7
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 8
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 14
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 2
+        }
+      }
+    },
+    {
+      "source": "Guwahati",
+      "destination": "Ranchi",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 2
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 5
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 11
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 9
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Vijayawada",
+      "destination": "Tirupati",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 1
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 2
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 9
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 8
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 2
+        }
+      }
+    },
+    {
+      "source": "Meerut",
+      "destination": "Amritsar",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 3
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 7
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 8
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Bangalore",
+      "destination": "Hyderabad",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 0
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 3
+        },
+        "Cab": {
+          "risk_level": "LOW",
+          "penalty": 5
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 8
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 1
+        }
+      }
+    },
+    {
+      "source": "Jamshedpur",
+      "destination": "Lucknow",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 0
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 6
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 7
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 12
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 2
+        }
+      }
+    },
+    {
+      "source": "Patna",
+      "destination": "Tiruchirappalli",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 3
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 3
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 6
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 17
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 2
+        }
+      }
+    },
+    {
+      "source": "Jammu",
+      "destination": "Surat",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 3
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 3
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 11
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 14
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Tirupati",
+      "destination": "Gurugram",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 0
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 2
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 10
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 13
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 1
+        }
+      }
+    },
+    {
+      "source": "Madurai",
+      "destination": "Bangalore",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 3
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 5
+        },
+        "Cab": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 18
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 2
+        }
+      }
+    },
+    {
+      "source": "Bhubaneswar",
+      "destination": "Chandigarh",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 0
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 2
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 10
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 13
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Tiruchirappalli",
+      "destination": "Chandigarh",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 1
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 3
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 7
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 16
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 1
+        }
+      }
+    },
+    {
+      "source": "Agra",
+      "destination": "Amritsar",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 1
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 5
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 6
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 12
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 1
+        }
+      }
+    },
+    {
+      "source": "Amritsar",
+      "destination": "Noida",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 1
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 8
+        },
+        "Cab": {
+          "risk_level": "LOW",
+          "penalty": 5
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 15
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 2
+        }
+      }
+    },
+    {
+      "source": "Delhi",
+      "destination": "Nashik",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 0
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 2
+        },
+        "Cab": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 9
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Nagpur",
+      "destination": "Mysore",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 1
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 5
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 11
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 15
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Madurai",
+      "destination": "Patna",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 3
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 2
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 6
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 14
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Rajkot",
+      "destination": "Tirupati",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 3
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 11
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 12
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 1
+        }
+      }
+    },
+    {
+      "source": "Amritsar",
+      "destination": "Meerut",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 7
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 11
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 10
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Nagpur",
+      "destination": "Indore",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 2
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 3
+        },
+        "Cab": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 17
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 2
+        }
+      }
+    },
+    {
+      "source": "Ranchi",
+      "destination": "Srinagar",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 2
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 9
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 8
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Rajkot",
+      "destination": "Nashik",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 5
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 6
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 8
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 2
+        }
+      }
+    },
+    {
+      "source": "Jaipur",
+      "destination": "Bangalore",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 0
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 8
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 6
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 9
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 2
+        }
+      }
+    },
+    {
+      "source": "Ahmedabad",
+      "destination": "Ranchi",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 0
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 7
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 7
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 14
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Goa",
+      "destination": "Gurugram",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 3
+        },
+        "Cab": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 17
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Ahmedabad",
+      "destination": "Madurai",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 3
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 7
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 9
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 12
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Aurangabad",
+      "destination": "Bhopal",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 2
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 3
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 8
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 14
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Nashik",
+      "destination": "Kolkata",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 2
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 5
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 9
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 9
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Meerut",
+      "destination": "Aurangabad",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 3
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 6
+        },
+        "Cab": {
+          "risk_level": "LOW",
+          "penalty": 5
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 9
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 2
+        }
+      }
+    },
+    {
+      "source": "Dehradun",
+      "destination": "Jamshedpur",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 1
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 6
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 8
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 10
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 1
+        }
+      }
+    },
+    {
+      "source": "Chennai",
+      "destination": "Ludhiana",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 0
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 3
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 9
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 12
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Kochi",
+      "destination": "Surat",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 3
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 8
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 8
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 17
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 2
+        }
+      }
+    },
+    {
+      "source": "Tirupati",
+      "destination": "Nagpur",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 2
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 8
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 18
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Surat",
+      "destination": "Jamshedpur",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 1
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Cab": {
+          "risk_level": "LOW",
+          "penalty": 5
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 9
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 2
+        }
+      }
+    },
+    {
+      "source": "Goa",
+      "destination": "Raipur",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 3
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 8
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 12
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 2
+        }
+      }
+    },
+    {
+      "source": "Pune",
+      "destination": "Kanpur",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 1
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 7
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 9
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 11
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 2
+        }
+      }
+    },
+    {
+      "source": "Raipur",
+      "destination": "Vadodara",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 2
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 6
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 11
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 12
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Jodhpur",
+      "destination": "Kolkata",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 0
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 7
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 10
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 12
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Gurugram",
+      "destination": "Rajkot",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 0
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 6
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 18
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 1
+        }
+      }
+    },
+    {
+      "source": "Noida",
+      "destination": "Thiruvananthapuram",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 1
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 7
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 11
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 16
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 2
+        }
+      }
+    },
+    {
+      "source": "Aurangabad",
+      "destination": "Vadodara",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 3
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 6
+        },
+        "Cab": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 9
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Varanasi",
+      "destination": "Udaipur",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 1
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 6
+        },
+        "Cab": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 13
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 2
+        }
+      }
+    },
+    {
+      "source": "Patna",
+      "destination": "Ahmedabad",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 3
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 10
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 10
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Hyderabad",
+      "destination": "Vadodara",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 2
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Cab": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 13
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Chennai",
+      "destination": "Coimbatore",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 1
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 7
+        },
+        "Cab": {
+          "risk_level": "LOW",
+          "penalty": 5
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 13
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 2
+        }
+      }
+    },
+    {
+      "source": "Shimla",
+      "destination": "Kolkata",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 3
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 6
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 6
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 11
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Bhubaneswar",
+      "destination": "Srinagar",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 1
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 5
+        },
+        "Cab": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 10
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 2
+        }
+      }
+    },
+    {
+      "source": "Ludhiana",
+      "destination": "Tirupati",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 2
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 8
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 10
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 18
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 2
+        }
+      }
+    },
+    {
+      "source": "Pune",
+      "destination": "Patna",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 1
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 6
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 9
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 1
+        }
+      }
+    },
+    {
+      "source": "Guwahati",
+      "destination": "Bhubaneswar",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 0
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 8
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 11
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 11
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Ahmedabad",
+      "destination": "Srinagar",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 3
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 8
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 11
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Tiruchirappalli",
+      "destination": "Kozhikode",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 0
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 7
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 7
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 14
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 1
+        }
+      }
+    },
+    {
+      "source": "Srinagar",
+      "destination": "Chennai",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 2
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 8
+        },
+        "Cab": {
+          "risk_level": "LOW",
+          "penalty": 5
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 12
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 1
+        }
+      }
+    },
+    {
+      "source": "Aurangabad",
+      "destination": "Vijayawada",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 5
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 9
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 8
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Nagpur",
+      "destination": "Raipur",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 2
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 3
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 8
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 8
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Goa",
+      "destination": "Jaipur",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 5
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 9
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 13
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 1
+        }
+      }
+    },
+    {
+      "source": "Nashik",
+      "destination": "Shimla",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 6
+        },
+        "Cab": {
+          "risk_level": "LOW",
+          "penalty": 5
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 14
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 2
+        }
+      }
+    },
+    {
+      "source": "Ranchi",
+      "destination": "Nashik",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 1
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Cab": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 14
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Shimla",
+      "destination": "Warangal",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 8
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 7
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 13
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 1
+        }
+      }
+    },
+    {
+      "source": "Amritsar",
+      "destination": "Mumbai",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 0
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 7
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 9
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 17
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 1
+        }
+      }
+    },
+    {
+      "source": "Jammu",
+      "destination": "Bangalore",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 0
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 7
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 8
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 16
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 1
+        }
+      }
+    },
+    {
+      "source": "Hyderabad",
+      "destination": "Madurai",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 3
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 10
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 12
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 2
+        }
+      }
+    },
+    {
+      "source": "Meerut",
+      "destination": "Shimla",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 1
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 3
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 10
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 18
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 1
+        }
+      }
+    },
+    {
+      "source": "Srinagar",
+      "destination": "Delhi",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 1
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 6
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 8
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 14
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 2
+        }
+      }
+    },
+    {
+      "source": "Indore",
+      "destination": "Vadodara",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 0
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 8
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 11
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 1
+        }
+      }
+    },
+    {
+      "source": "Tirupati",
+      "destination": "Chennai",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 6
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 9
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 15
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 1
+        }
+      }
+    },
+    {
+      "source": "Chandigarh",
+      "destination": "Bhopal",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 3
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 7
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 7
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 16
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 1
+        }
+      }
+    },
+    {
+      "source": "Nagpur",
+      "destination": "Agra",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 1
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 7
+        },
+        "Cab": {
+          "risk_level": "LOW",
+          "penalty": 5
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 12
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 2
+        }
+      }
+    },
+    {
+      "source": "Kochi",
+      "destination": "Amritsar",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Cab": {
+          "risk_level": "LOW",
+          "penalty": 5
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 11
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 2
+        }
+      }
+    },
+    {
+      "source": "Goa",
+      "destination": "Meerut",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 2
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 3
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 7
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 10
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Amritsar",
+      "destination": "Indore",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 0
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 3
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 11
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 17
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Srinagar",
+      "destination": "Amritsar",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 3
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 5
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 7
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 14
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 1
+        }
+      }
+    },
+    {
+      "source": "Raipur",
+      "destination": "Agra",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 3
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 3
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 6
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 18
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 2
+        }
+      }
+    },
+    {
+      "source": "Bhubaneswar",
+      "destination": "Patna",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 0
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 8
+        },
+        "Cab": {
+          "risk_level": "LOW",
+          "penalty": 5
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 14
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Vadodara",
+      "destination": "Goa",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 1
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 8
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 11
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 8
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 2
+        }
+      }
+    },
+    {
+      "source": "Kolkata",
+      "destination": "Ludhiana",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 1
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 8
+        },
+        "Cab": {
+          "risk_level": "LOW",
+          "penalty": 5
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 15
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Guwahati",
+      "destination": "Bangalore",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 3
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 7
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 9
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 15
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 2
+        }
+      }
+    },
+    {
+      "source": "Bangalore",
+      "destination": "Aurangabad",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 5
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 11
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 10
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 2
+        }
+      }
+    },
+    {
+      "source": "Udaipur",
+      "destination": "Varanasi",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 3
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 5
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 8
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 11
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 2
+        }
+      }
+    },
+    {
+      "source": "Mangalore",
+      "destination": "Coimbatore",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 2
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 8
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 11
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 18
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Amritsar",
+      "destination": "Kolkata",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 2
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 5
+        },
+        "Cab": {
+          "risk_level": "LOW",
+          "penalty": 5
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 12
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Hyderabad",
+      "destination": "Nagpur",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 2
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 9
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 16
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Ranchi",
+      "destination": "Madurai",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 1
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 3
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 7
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 14
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 2
+        }
+      }
+    },
+    {
+      "source": "Jamshedpur",
+      "destination": "Tiruchirappalli",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 1
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 7
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 7
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 9
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 1
+        }
+      }
+    },
+    {
+      "source": "Udaipur",
+      "destination": "Warangal",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 3
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 11
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 14
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Ranchi",
+      "destination": "Vijayawada",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 1
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 8
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 10
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 14
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 2
+        }
+      }
+    },
+    {
+      "source": "Jammu",
+      "destination": "Coimbatore",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 0
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 8
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 10
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 15
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Vijayawada",
+      "destination": "Ranchi",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 2
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 10
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 14
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 2
+        }
+      }
+    },
+    {
+      "source": "Mangalore",
+      "destination": "Jaipur",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 8
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 7
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 15
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Srinagar",
+      "destination": "Madurai",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 2
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 5
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 11
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 8
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 1
+        }
+      }
+    },
+    {
+      "source": "Kochi",
+      "destination": "Ahmedabad",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 2
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 7
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 10
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 10
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 1
+        }
+      }
+    },
+    {
+      "source": "Kanpur",
+      "destination": "Bhopal",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 1
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 6
+        },
+        "Cab": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 14
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 2
+        }
+      }
+    },
+    {
+      "source": "Dehradun",
+      "destination": "Varanasi",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 7
+        },
+        "Cab": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 9
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 2
+        }
+      }
+    },
+    {
+      "source": "Chandigarh",
+      "destination": "Jodhpur",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 3
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 3
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 11
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 10
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Jamshedpur",
+      "destination": "Kanpur",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 2
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 5
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 9
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 11
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 1
+        }
+      }
+    },
+    {
+      "source": "Tirupati",
+      "destination": "Jodhpur",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 2
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 10
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 12
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 1
+        }
+      }
+    },
+    {
+      "source": "Dehradun",
+      "destination": "Thiruvananthapuram",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 2
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 8
+        },
+        "Cab": {
+          "risk_level": "LOW",
+          "penalty": 5
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 15
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Agra",
+      "destination": "Bangalore",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 2
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 9
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 11
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 2
+        }
+      }
+    },
+    {
+      "source": "Madurai",
+      "destination": "Vijayawada",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 0
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 8
+        },
+        "Cab": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 8
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Varanasi",
+      "destination": "Jammu",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 1
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 8
+        },
+        "Cab": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 17
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Mangalore",
+      "destination": "Jodhpur",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 1
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 3
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 11
+        },
+        "Bike": {
+          "risk_level": "HIGH",
+          "penalty": 18
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 0
+        }
+      }
+    },
+    {
+      "source": "Aurangabad",
+      "destination": "Rajkot",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 3
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 11
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 12
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 1
+        }
+      }
+    },
+    {
+      "source": "Bhubaneswar",
+      "destination": "Bhopal",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 1
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 6
+        },
+        "Cab": {
+          "risk_level": "LOW",
+          "penalty": 5
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 10
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 1
+        }
+      }
+    },
+    {
+      "source": "Lucknow",
+      "destination": "Meerut",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 0
+        },
+        "Bus": {
+          "risk_level": "MODERATE",
+          "penalty": 6
+        },
+        "Cab": {
+          "risk_level": "LOW",
+          "penalty": 4
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 12
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 2
+        }
+      }
+    },
+    {
+      "source": "Visakhapatnam",
+      "destination": "Ahmedabad",
+      "transport_risks": {
+        "Train": {
+          "risk_level": "LOW",
+          "penalty": 3
+        },
+        "Bus": {
+          "risk_level": "LOW",
+          "penalty": 5
+        },
+        "Cab": {
+          "risk_level": "MODERATE",
+          "penalty": 7
+        },
+        "Bike": {
+          "risk_level": "MODERATE",
+          "penalty": 9
+        },
+        "Flight": {
+          "risk_level": "LOW",
+          "penalty": 2
+        }
+      }
+    }
+  ],
+  "default_route_risk": {
+    "risk_level": "LOW",
+    "penalty": 0
+  }
+}

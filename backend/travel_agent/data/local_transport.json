@@ -1,0 +1,2762 @@
+{
+  "Bangalore": {
+    "home_to_boarding": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 90,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Local Auto",
+        "cost": 120,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 250,
+        "comfort": 9
+      }
+    ],
+    "arrival_to_hotel": [
+      {
+        "mode": "Airport Bus",
+        "provider": "BMTC Vayu Vajra",
+        "cost": 250,
+        "comfort": 7
+      },
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 180,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 300,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 650,
+        "comfort": 9
+      }
+    ],
+    "city_travel": [
+      {
+        "mode": "City Bus",
+        "provider": "BMTC",
+        "cost": 80,
+        "comfort": 4
+      },
+      {
+        "mode": "Metro",
+        "provider": "Namma Metro",
+        "cost": 120,
+        "comfort": 8
+      },
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 250,
+        "comfort": 6
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 300,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 500,
+        "comfort": 9
+      }
+    ],
+    "hotel_to_boarding": [
+      {
+        "mode": "Metro",
+        "provider": "Namma Metro",
+        "cost": 60,
+        "comfort": 7
+      },
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 150,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 180,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 300,
+        "comfort": 9
+      }
+    ],
+    "boarding_to_home": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 90,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Local Auto",
+        "cost": 120,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 250,
+        "comfort": 9
+      }
+    ]
+  },
+  "Chennai": {
+    "home_to_boarding": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 80,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Local Auto",
+        "cost": 100,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 220,
+        "comfort": 9
+      }
+    ],
+    "arrival_to_hotel": [
+      {
+        "mode": "Metro",
+        "provider": "Chennai Metro",
+        "cost": 70,
+        "comfort": 7
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 180,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 400,
+        "comfort": 9
+      }
+    ],
+    "city_travel": [
+      {
+        "mode": "Bus",
+        "provider": "MTC",
+        "cost": 70,
+        "comfort": 4
+      },
+      {
+        "mode": "Metro",
+        "provider": "Chennai Metro",
+        "cost": 120,
+        "comfort": 8
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 250,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 450,
+        "comfort": 9
+      }
+    ],
+    "hotel_to_boarding": [
+      {
+        "mode": "Metro",
+        "provider": "Chennai Metro",
+        "cost": 70,
+        "comfort": 7
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 180,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 400,
+        "comfort": 9
+      }
+    ],
+    "boarding_to_home": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 80,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Local Auto",
+        "cost": 100,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 220,
+        "comfort": 9
+      }
+    ]
+  },
+  "Mumbai": {
+    "home_to_boarding": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 100,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 130,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 300,
+        "comfort": 9
+      }
+    ],
+    "arrival_to_hotel": [
+      {
+        "mode": "Local Train",
+        "provider": "Mumbai Local",
+        "cost": 50,
+        "comfort": 6
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 250,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 550,
+        "comfort": 9
+      }
+    ],
+    "city_travel": [
+      {
+        "mode": "Bus",
+        "provider": "BEST",
+        "cost": 80,
+        "comfort": 4
+      },
+      {
+        "mode": "Local Train",
+        "provider": "Mumbai Local",
+        "cost": 100,
+        "comfort": 7
+      },
+      {
+        "mode": "Metro",
+        "provider": "Mumbai Metro",
+        "cost": 120,
+        "comfort": 8
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 600,
+        "comfort": 9
+      }
+    ],
+    "hotel_to_boarding": [
+      {
+        "mode": "Local Train",
+        "provider": "Mumbai Local",
+        "cost": 50,
+        "comfort": 6
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 250,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 550,
+        "comfort": 9
+      }
+    ],
+    "boarding_to_home": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 100,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 130,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 300,
+        "comfort": 9
+      }
+    ]
+  },
+  "Delhi": {
+    "home_to_boarding": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 90,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 120,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 280,
+        "comfort": 9
+      }
+    ],
+    "arrival_to_hotel": [
+      {
+        "mode": "Metro",
+        "provider": "Delhi Metro",
+        "cost": 80,
+        "comfort": 8
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 220,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 500,
+        "comfort": 9
+      }
+    ],
+    "city_travel": [
+      {
+        "mode": "Bus",
+        "provider": "DTC",
+        "cost": 70,
+        "comfort": 4
+      },
+      {
+        "mode": "Metro",
+        "provider": "Delhi Metro",
+        "cost": 120,
+        "comfort": 9
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 250,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 550,
+        "comfort": 9
+      }
+    ],
+    "hotel_to_boarding": [
+      {
+        "mode": "Metro",
+        "provider": "Delhi Metro",
+        "cost": 80,
+        "comfort": 8
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 220,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 500,
+        "comfort": 9
+      }
+    ],
+    "boarding_to_home": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 90,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 120,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 280,
+        "comfort": 9
+      }
+    ]
+  },
+  "Hyderabad": {
+    "home_to_boarding": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 90,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 120,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 250,
+        "comfort": 9
+      }
+    ],
+    "arrival_to_hotel": [
+      {
+        "mode": "Metro",
+        "provider": "Hyderabad Metro",
+        "cost": 70,
+        "comfort": 8
+      },
+      {
+        "mode": "Bus",
+        "provider": "TSRTC Pushpak",
+        "cost": 120,
+        "comfort": 6
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 220,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 450,
+        "comfort": 9
+      }
+    ],
+    "city_travel": [
+      {
+        "mode": "Bus",
+        "provider": "TSRTC",
+        "cost": 70,
+        "comfort": 4
+      },
+      {
+        "mode": "Metro",
+        "provider": "Hyderabad Metro",
+        "cost": 120,
+        "comfort": 8
+      },
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 200,
+        "comfort": 6
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 250,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 500,
+        "comfort": 9
+      }
+    ],
+    "hotel_to_boarding": [
+      {
+        "mode": "Metro",
+        "provider": "Hyderabad Metro",
+        "cost": 70,
+        "comfort": 8
+      },
+      {
+        "mode": "Bus",
+        "provider": "TSRTC Pushpak",
+        "cost": 120,
+        "comfort": 6
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 220,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 450,
+        "comfort": 9
+      }
+    ],
+    "boarding_to_home": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 90,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 120,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 250,
+        "comfort": 9
+      }
+    ]
+  },
+  "Kolkata": {
+    "home_to_boarding": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 80,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 100,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 220,
+        "comfort": 9
+      }
+    ],
+    "arrival_to_hotel": [
+      {
+        "mode": "Metro",
+        "provider": "Kolkata Metro",
+        "cost": 50,
+        "comfort": 8
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 180,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 400,
+        "comfort": 9
+      }
+    ],
+    "city_travel": [
+      {
+        "mode": "Bus",
+        "provider": "WBTC",
+        "cost": 60,
+        "comfort": 4
+      },
+      {
+        "mode": "Metro",
+        "provider": "Kolkata Metro",
+        "cost": 100,
+        "comfort": 8
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 220,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 450,
+        "comfort": 9
+      }
+    ],
+    "hotel_to_boarding": [
+      {
+        "mode": "Metro",
+        "provider": "Kolkata Metro",
+        "cost": 50,
+        "comfort": 8
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 180,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 400,
+        "comfort": 9
+      }
+    ],
+    "boarding_to_home": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 80,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 100,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 220,
+        "comfort": 9
+      }
+    ]
+  },
+  "Pune": {
+    "home_to_boarding": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 90,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 120,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 250,
+        "comfort": 9
+      }
+    ],
+    "arrival_to_hotel": [
+      {
+        "mode": "Bus",
+        "provider": "PMPML",
+        "cost": 80,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 200,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 450,
+        "comfort": 9
+      }
+    ],
+    "city_travel": [
+      {
+        "mode": "Bus",
+        "provider": "PMPML",
+        "cost": 70,
+        "comfort": 4
+      },
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 180,
+        "comfort": 6
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 250,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 450,
+        "comfort": 9
+      }
+    ],
+    "hotel_to_boarding": [
+      {
+        "mode": "Bus",
+        "provider": "PMPML",
+        "cost": 80,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 200,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 450,
+        "comfort": 9
+      }
+    ],
+    "boarding_to_home": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 90,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 120,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 250,
+        "comfort": 9
+      }
+    ]
+  },
+  "Ahmedabad": {
+    "home_to_boarding": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 80,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 110,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 240,
+        "comfort": 9
+      }
+    ],
+    "arrival_to_hotel": [
+      {
+        "mode": "BRTS",
+        "provider": "Janmarg",
+        "cost": 70,
+        "comfort": 7
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 180,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 420,
+        "comfort": 9
+      }
+    ],
+    "city_travel": [
+      {
+        "mode": "Bus",
+        "provider": "AMTS",
+        "cost": 60,
+        "comfort": 4
+      },
+      {
+        "mode": "Metro",
+        "provider": "Ahmedabad Metro",
+        "cost": 100,
+        "comfort": 8
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 220,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 450,
+        "comfort": 9
+      }
+    ],
+    "hotel_to_boarding": [
+      {
+        "mode": "BRTS",
+        "provider": "Janmarg",
+        "cost": 70,
+        "comfort": 7
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 180,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 420,
+        "comfort": 9
+      }
+    ],
+    "boarding_to_home": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 80,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 110,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 240,
+        "comfort": 9
+      }
+    ]
+  },
+  "Jaipur": {
+    "home_to_boarding": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 80,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 100,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 220,
+        "comfort": 9
+      }
+    ],
+    "arrival_to_hotel": [
+      {
+        "mode": "Metro",
+        "provider": "Jaipur Metro",
+        "cost": 60,
+        "comfort": 7
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 180,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 400,
+        "comfort": 9
+      }
+    ],
+    "city_travel": [
+      {
+        "mode": "Bus",
+        "provider": "JCTSL",
+        "cost": 60,
+        "comfort": 4
+      },
+      {
+        "mode": "Metro",
+        "provider": "Jaipur Metro",
+        "cost": 100,
+        "comfort": 8
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 220,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 420,
+        "comfort": 9
+      }
+    ],
+    "hotel_to_boarding": [
+      {
+        "mode": "Metro",
+        "provider": "Jaipur Metro",
+        "cost": 60,
+        "comfort": 7
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 180,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 400,
+        "comfort": 9
+      }
+    ],
+    "boarding_to_home": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 80,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 100,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 220,
+        "comfort": 9
+      }
+    ]
+  },
+  "Lucknow": {
+    "home_to_boarding": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 70,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 90,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 200,
+        "comfort": 9
+      }
+    ],
+    "arrival_to_hotel": [
+      {
+        "mode": "Metro",
+        "provider": "Lucknow Metro",
+        "cost": 50,
+        "comfort": 8
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 160,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 350,
+        "comfort": 9
+      }
+    ],
+    "city_travel": [
+      {
+        "mode": "Bus",
+        "provider": "UPSRTC City Bus",
+        "cost": 50,
+        "comfort": 4
+      },
+      {
+        "mode": "Metro",
+        "provider": "Lucknow Metro",
+        "cost": 90,
+        "comfort": 8
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 200,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 400,
+        "comfort": 9
+      }
+    ],
+    "hotel_to_boarding": [
+      {
+        "mode": "Metro",
+        "provider": "Lucknow Metro",
+        "cost": 50,
+        "comfort": 8
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 160,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 350,
+        "comfort": 9
+      }
+    ],
+    "boarding_to_home": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 70,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 90,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 200,
+        "comfort": 9
+      }
+    ]
+  },
+  "Patna": {
+    "home_to_boarding": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 70,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 90,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 180,
+        "comfort": 9
+      }
+    ],
+    "arrival_to_hotel": [
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 150,
+        "comfort": 5
+      },
+      {
+        "mode": "Bus",
+        "provider": "BSRTC",
+        "cost": 60,
+        "comfort": 4
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 300,
+        "comfort": 9
+      }
+    ],
+    "city_travel": [
+      {
+        "mode": "Bus",
+        "provider": "BSRTC",
+        "cost": 50,
+        "comfort": 4
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 180,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 350,
+        "comfort": 9
+      }
+    ],
+    "hotel_to_boarding": [
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 150,
+        "comfort": 5
+      },
+      {
+        "mode": "Bus",
+        "provider": "BSRTC",
+        "cost": 60,
+        "comfort": 4
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 300,
+        "comfort": 9
+      }
+    ],
+    "boarding_to_home": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 70,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 90,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 180,
+        "comfort": 9
+      }
+    ]
+  },
+  "Bhubaneswar": {
+    "home_to_boarding": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 80,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 100,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 220,
+        "comfort": 9
+      }
+    ],
+    "arrival_to_hotel": [
+      {
+        "mode": "Mo Bus",
+        "provider": "CRUT",
+        "cost": 60,
+        "comfort": 6
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 180,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 350,
+        "comfort": 9
+      }
+    ],
+    "city_travel": [
+      {
+        "mode": "Mo Bus",
+        "provider": "CRUT",
+        "cost": 70,
+        "comfort": 6
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 200,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 400,
+        "comfort": 9
+      }
+    ],
+    "hotel_to_boarding": [
+      {
+        "mode": "Mo Bus",
+        "provider": "CRUT",
+        "cost": 60,
+        "comfort": 6
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 180,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 350,
+        "comfort": 9
+      }
+    ],
+    "boarding_to_home": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 80,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 100,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 220,
+        "comfort": 9
+      }
+    ]
+  },
+  "Visakhapatnam": {
+    "home_to_boarding": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 80,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 100,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 220,
+        "comfort": 9
+      }
+    ],
+    "arrival_to_hotel": [
+      {
+        "mode": "City Bus",
+        "provider": "APSRTC",
+        "cost": 60,
+        "comfort": 4
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 180,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 350,
+        "comfort": 9
+      }
+    ],
+    "city_travel": [
+      {
+        "mode": "City Bus",
+        "provider": "APSRTC",
+        "cost": 70,
+        "comfort": 4
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 200,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 420,
+        "comfort": 9
+      }
+    ],
+    "hotel_to_boarding": [
+      {
+        "mode": "City Bus",
+        "provider": "APSRTC",
+        "cost": 60,
+        "comfort": 4
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 180,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 350,
+        "comfort": 9
+      }
+    ],
+    "boarding_to_home": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 80,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 100,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 220,
+        "comfort": 9
+      }
+    ]
+  },
+  "Chandigarh": {
+    "home_to_boarding": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 80,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 100,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 220,
+        "comfort": 9
+      }
+    ],
+    "arrival_to_hotel": [
+      {
+        "mode": "Bus",
+        "provider": "CTU",
+        "cost": 60,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 180,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 380,
+        "comfort": 9
+      }
+    ],
+    "city_travel": [
+      {
+        "mode": "Bus",
+        "provider": "CTU",
+        "cost": 70,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 200,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 420,
+        "comfort": 9
+      }
+    ],
+    "hotel_to_boarding": [
+      {
+        "mode": "Bus",
+        "provider": "CTU",
+        "cost": 60,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 180,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 380,
+        "comfort": 9
+      }
+    ],
+    "boarding_to_home": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 80,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 100,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 220,
+        "comfort": 9
+      }
+    ]
+  },
+  "Dehradun": {
+    "home_to_boarding": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 70,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 90,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 200,
+        "comfort": 9
+      }
+    ],
+    "arrival_to_hotel": [
+      {
+        "mode": "Bus",
+        "provider": "UTC",
+        "cost": 60,
+        "comfort": 4
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 150,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 320,
+        "comfort": 9
+      }
+    ],
+    "city_travel": [
+      {
+        "mode": "Bus",
+        "provider": "UTC",
+        "cost": 60,
+        "comfort": 4
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 180,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 350,
+        "comfort": 9
+      }
+    ],
+    "hotel_to_boarding": [
+      {
+        "mode": "Bus",
+        "provider": "UTC",
+        "cost": 60,
+        "comfort": 4
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 150,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 320,
+        "comfort": 9
+      }
+    ],
+    "boarding_to_home": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 70,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 90,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 200,
+        "comfort": 9
+      }
+    ]
+  },
+  "Goa": {
+    "home_to_boarding": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 90,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 120,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 250,
+        "comfort": 9
+      }
+    ],
+    "arrival_to_hotel": [
+      {
+        "mode": "Shuttle Bus",
+        "provider": "Kadamba",
+        "cost": 80,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 220,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 450,
+        "comfort": 9
+      }
+    ],
+    "city_travel": [
+      {
+        "mode": "Bus",
+        "provider": "Kadamba",
+        "cost": 70,
+        "comfort": 4
+      },
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 180,
+        "comfort": 6
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 250,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 500,
+        "comfort": 9
+      }
+    ],
+    "hotel_to_boarding": [
+      {
+        "mode": "Shuttle Bus",
+        "provider": "Kadamba",
+        "cost": 80,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 220,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 450,
+        "comfort": 9
+      }
+    ],
+    "boarding_to_home": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 90,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 120,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 250,
+        "comfort": 9
+      }
+    ]
+  },
+  "Nagpur": {
+    "home_to_boarding": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 80,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 100,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 220,
+        "comfort": 9
+      }
+    ],
+    "arrival_to_hotel": [
+      {
+        "mode": "City Bus",
+        "provider": "Aapli Bus",
+        "cost": 60,
+        "comfort": 4
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 180,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 350,
+        "comfort": 9
+      }
+    ],
+    "city_travel": [
+      {
+        "mode": "Bus",
+        "provider": "Aapli Bus",
+        "cost": 70,
+        "comfort": 4
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 200,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 400,
+        "comfort": 9
+      }
+    ],
+    "hotel_to_boarding": [
+      {
+        "mode": "City Bus",
+        "provider": "Aapli Bus",
+        "cost": 60,
+        "comfort": 4
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 180,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 350,
+        "comfort": 9
+      }
+    ],
+    "boarding_to_home": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 80,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 100,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 220,
+        "comfort": 9
+      }
+    ]
+  },
+  "Indore": {
+    "home_to_boarding": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 80,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 100,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 220,
+        "comfort": 9
+      }
+    ],
+    "arrival_to_hotel": [
+      {
+        "mode": "Bus",
+        "provider": "iBus",
+        "cost": 60,
+        "comfort": 6
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 180,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 350,
+        "comfort": 9
+      }
+    ],
+    "city_travel": [
+      {
+        "mode": "Bus",
+        "provider": "iBus",
+        "cost": 70,
+        "comfort": 6
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 200,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 400,
+        "comfort": 9
+      }
+    ],
+    "hotel_to_boarding": [
+      {
+        "mode": "Bus",
+        "provider": "iBus",
+        "cost": 60,
+        "comfort": 6
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 180,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 350,
+        "comfort": 9
+      }
+    ],
+    "boarding_to_home": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 80,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 100,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 220,
+        "comfort": 9
+      }
+    ]
+  },
+  "Trichy": {
+    "home_to_boarding": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 70,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 90,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 200,
+        "comfort": 9
+      }
+    ],
+    "arrival_to_hotel": [
+      {
+        "mode": "Town Bus",
+        "provider": "TNSTC",
+        "cost": 50,
+        "comfort": 4
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 150,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 300,
+        "comfort": 9
+      }
+    ],
+    "city_travel": [
+      {
+        "mode": "Bus",
+        "provider": "TNSTC",
+        "cost": 60,
+        "comfort": 4
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 180,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 350,
+        "comfort": 9
+      }
+    ],
+    "hotel_to_boarding": [
+      {
+        "mode": "Town Bus",
+        "provider": "TNSTC",
+        "cost": 50,
+        "comfort": 4
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 150,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 300,
+        "comfort": 9
+      }
+    ],
+    "boarding_to_home": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 70,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 90,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 200,
+        "comfort": 9
+      }
+    ]
+  },
+  "Varanasi": {
+    "home_to_boarding": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 70,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 90,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 200,
+        "comfort": 9
+      }
+    ],
+    "arrival_to_hotel": [
+      {
+        "mode": "City Bus",
+        "provider": "UPSRTC",
+        "cost": 50,
+        "comfort": 4
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 160,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 320,
+        "comfort": 9
+      }
+    ],
+    "city_travel": [
+      {
+        "mode": "Bus",
+        "provider": "UPSRTC",
+        "cost": 60,
+        "comfort": 4
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 180,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 350,
+        "comfort": 9
+      }
+    ],
+    "hotel_to_boarding": [
+      {
+        "mode": "City Bus",
+        "provider": "UPSRTC",
+        "cost": 50,
+        "comfort": 4
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 160,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 320,
+        "comfort": 9
+      }
+    ],
+    "boarding_to_home": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 70,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 90,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 200,
+        "comfort": 9
+      }
+    ]
+  },
+  "Madurai": {
+    "home_to_boarding": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 70,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 90,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 200,
+        "comfort": 9
+      }
+    ],
+    "arrival_to_hotel": [
+      {
+        "mode": "Town Bus",
+        "provider": "TNSTC",
+        "cost": 50,
+        "comfort": 4
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 150,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 300,
+        "comfort": 9
+      }
+    ],
+    "city_travel": [
+      {
+        "mode": "Bus",
+        "provider": "TNSTC",
+        "cost": 60,
+        "comfort": 4
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 180,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 350,
+        "comfort": 9
+      }
+    ],
+    "hotel_to_boarding": [
+      {
+        "mode": "Town Bus",
+        "provider": "TNSTC",
+        "cost": 50,
+        "comfort": 4
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 150,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 300,
+        "comfort": 9
+      }
+    ],
+    "boarding_to_home": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 70,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 90,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 200,
+        "comfort": 9
+      }
+    ]
+  },
+  "Coimbatore": {
+    "home_to_boarding": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 70,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 90,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 200,
+        "comfort": 9
+      }
+    ],
+    "arrival_to_hotel": [
+      {
+        "mode": "City Bus",
+        "provider": "TNSTC",
+        "cost": 50,
+        "comfort": 4
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 150,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 320,
+        "comfort": 9
+      }
+    ],
+    "city_travel": [
+      {
+        "mode": "Bus",
+        "provider": "TNSTC",
+        "cost": 60,
+        "comfort": 4
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 180,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 350,
+        "comfort": 9
+      }
+    ],
+    "hotel_to_boarding": [
+      {
+        "mode": "City Bus",
+        "provider": "TNSTC",
+        "cost": 50,
+        "comfort": 4
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 150,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 320,
+        "comfort": 9
+      }
+    ],
+    "boarding_to_home": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 70,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 90,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 200,
+        "comfort": 9
+      }
+    ]
+  },
+  "Kochi": {
+    "home_to_boarding": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 80,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 100,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 220,
+        "comfort": 9
+      }
+    ],
+    "arrival_to_hotel": [
+      {
+        "mode": "Metro",
+        "provider": "Kochi Metro",
+        "cost": 60,
+        "comfort": 8
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 180,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 350,
+        "comfort": 9
+      }
+    ],
+    "city_travel": [
+      {
+        "mode": "Bus",
+        "provider": "KSRTC",
+        "cost": 60,
+        "comfort": 4
+      },
+      {
+        "mode": "Metro",
+        "provider": "Kochi Metro",
+        "cost": 100,
+        "comfort": 8
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 220,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 400,
+        "comfort": 9
+      }
+    ],
+    "hotel_to_boarding": [
+      {
+        "mode": "Metro",
+        "provider": "Kochi Metro",
+        "cost": 60,
+        "comfort": 8
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 180,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 350,
+        "comfort": 9
+      }
+    ],
+    "boarding_to_home": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 80,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 100,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 220,
+        "comfort": 9
+      }
+    ]
+  },
+  "Mysore": {
+    "home_to_boarding": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 70,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 90,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 200,
+        "comfort": 9
+      }
+    ],
+    "arrival_to_hotel": [
+      {
+        "mode": "City Bus",
+        "provider": "KSRTC",
+        "cost": 50,
+        "comfort": 4
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 150,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 300,
+        "comfort": 9
+      }
+    ],
+    "city_travel": [
+      {
+        "mode": "Bus",
+        "provider": "KSRTC",
+        "cost": 60,
+        "comfort": 4
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 180,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 350,
+        "comfort": 9
+      }
+    ],
+    "hotel_to_boarding": [
+      {
+        "mode": "City Bus",
+        "provider": "KSRTC",
+        "cost": 50,
+        "comfort": 4
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 150,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 300,
+        "comfort": 9
+      }
+    ],
+    "boarding_to_home": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 70,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 90,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 200,
+        "comfort": 9
+      }
+    ]
+  },
+  "Surat": {
+    "home_to_boarding": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 80,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 100,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 220,
+        "comfort": 9
+      }
+    ],
+    "arrival_to_hotel": [
+      {
+        "mode": "City Bus",
+        "provider": "SMC Bus",
+        "cost": 60,
+        "comfort": 4
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 180,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 350,
+        "comfort": 9
+      }
+    ],
+    "city_travel": [
+      {
+        "mode": "Bus",
+        "provider": "SMC Bus",
+        "cost": 70,
+        "comfort": 4
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 200,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 400,
+        "comfort": 9
+      }
+    ],
+    "hotel_to_boarding": [
+      {
+        "mode": "City Bus",
+        "provider": "SMC Bus",
+        "cost": 60,
+        "comfort": 4
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 180,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 350,
+        "comfort": 9
+      }
+    ],
+    "boarding_to_home": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 80,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 100,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 220,
+        "comfort": 9
+      }
+    ]
+  },
+  "Salem": {
+    "home_to_boarding": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 70,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 90,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 200,
+        "comfort": 9
+      }
+    ],
+    "arrival_to_hotel": [
+      {
+        "mode": "City Bus",
+        "provider": "TNSTC",
+        "cost": 50,
+        "comfort": 4
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 150,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 320,
+        "comfort": 9
+      }
+    ],
+    "city_travel": [
+      {
+        "mode": "Bus",
+        "provider": "TNSTC",
+        "cost": 60,
+        "comfort": 4
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 180,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 350,
+        "comfort": 9
+      }
+    ],
+    "hotel_to_boarding": [
+      {
+        "mode": "City Bus",
+        "provider": "TNSTC",
+        "cost": 50,
+        "comfort": 4
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 150,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 320,
+        "comfort": 9
+      }
+    ],
+    "boarding_to_home": [
+      {
+        "mode": "Bike Taxi",
+        "provider": "Rapido",
+        "cost": 70,
+        "comfort": 5
+      },
+      {
+        "mode": "Auto",
+        "provider": "Auto Rickshaw",
+        "cost": 90,
+        "comfort": 5
+      },
+      {
+        "mode": "Cab",
+        "provider": "Uber",
+        "cost": 200,
+        "comfort": 9
+      }
+    ]
+  }
+}

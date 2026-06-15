@@ -1,0 +1,132 @@
+{
+  "Bangalore": {
+    "train_station": "KSR Bengaluru",
+    "bus_stand": "Majestic Bus Stand",
+    "airport": "Kempegowda International Airport"
+  },
+  "Chennai": {
+    "train_station": "Chennai Central",
+    "bus_stand": "CMBT Bus Terminus",
+    "airport": "Chennai International Airport"
+  },
+  "Mumbai": {
+    "train_station": "Mumbai Central",
+    "bus_stand": "Mumbai Central Bus Stand",
+    "airport": "Chhatrapati Shivaji Maharaj International Airport"
+  },
+  "Delhi": {
+    "train_station": "New Delhi Railway Station",
+    "bus_stand": "Kashmere Gate ISBT",
+    "airport": "Indira Gandhi International Airport"
+  },
+  "Hyderabad": {
+    "train_station": "Secunderabad Junction",
+    "bus_stand": "MGBS Bus Station",
+    "airport": "Rajiv Gandhi International Airport"
+  },
+  "Goa": {
+    "train_station": "Madgaon Railway Station",
+    "bus_stand": "Panaji Bus Stand",
+    "airport": "Manohar International Airport"
+  },
+  "Mysore": {
+    "train_station": "Mysore Junction",
+    "bus_stand": "Mysore City Bus Stand",
+    "airport": "Mysore Airport"
+  },
+  "Madurai": {
+    "train_station": "Madurai Junction",
+    "bus_stand": "Mattuthavani Bus Stand",
+    "airport": "Madurai Airport"
+  },
+  "Coimbatore": {
+    "train_station": "Coimbatore Junction",
+    "bus_stand": "Gandhipuram Bus Stand",
+    "airport": "Coimbatore International Airport"
+  },
+  "Kochi": {
+    "train_station": "Ernakulam Junction",
+    "bus_stand": "Vyttila Mobility Hub",
+    "airport": "Cochin International Airport"
+  },
+  "Kolkata": {
+    "train_station": "Howrah Junction",
+    "bus_stand": "Esplanade Bus Terminus",
+    "airport": "Netaji Subhas Chandra Bose International Airport"
+  },
+  "Pune": {
+    "train_station": "Pune Junction",
+    "bus_stand": "Swargate Bus Stand",
+    "airport": "Pune International Airport"
+  },
+  "Ahmedabad": {
+    "train_station": "Ahmedabad Junction",
+    "bus_stand": "Geeta Mandir Bus Stand",
+    "airport": "Sardar Vallabhbhai Patel International Airport"
+  },
+  "Jaipur": {
+    "train_station": "Jaipur Junction",
+    "bus_stand": "Sindhi Camp Bus Stand",
+    "airport": "Jaipur International Airport"
+  },
+  "Lucknow": {
+    "train_station": "Lucknow Junction",
+    "bus_stand": "Alambagh Bus Stand",
+    "airport": "Chaudhary Charan Singh International Airport"
+  },
+  "Patna": {
+    "train_station": "Patna Junction",
+    "bus_stand": "Mithapur Bus Stand",
+    "airport": "Jay Prakash Narayan Airport"
+  },
+  "Bhubaneswar": {
+    "train_station": "Bhubaneswar Railway Station",
+    "bus_stand": "Baramunda Bus Stand",
+    "airport": "Biju Patnaik International Airport"
+  },
+  "Visakhapatnam": {
+    "train_station": "Visakhapatnam Junction",
+    "bus_stand": "Dwaraka Bus Station",
+    "airport": "Visakhapatnam International Airport"
+  },
+  "Chandigarh": {
+    "train_station": "Chandigarh Junction",
+    "bus_stand": "Sector 17 ISBT",
+    "airport": "Chandigarh International Airport"
+  },
+  "Dehradun": {
+    "train_station": "Dehradun Railway Station",
+    "bus_stand": "ISBT Dehradun",
+    "airport": "Jolly Grant Airport"
+  },
+  "Nagpur": {
+    "train_station": "Nagpur Junction",
+    "bus_stand": "Mor Bhavan Bus Stand",
+    "airport": "Dr. Babasaheb Ambedkar International Airport"
+  },
+  "Indore": {
+    "train_station": "Indore Junction",
+    "bus_stand": "Sarwate Bus Stand",
+    "airport": "Devi Ahilyabai Holkar Airport"
+  },
+  "Trichy": {
+    "train_station": "Tiruchirappalli Junction",
+    "bus_stand": "Central Bus Stand",
+    "airport": "Tiruchirappalli International Airport"
+  },
+  "Varanasi": {
+    "train_station": "Varanasi Junction",
+    "bus_stand": "Varanasi Bus Stand",
+    "airport": "Lal Bahadur Shastri International Airport"
+  },
+  "Surat": {
+    "train_station": "Surat Railway Station",
+    "bus_stand": "Central Bus Station",
+    "airport": "Surat Airport"
+  },
+  "Salem": {
+    "train_station": "Salem Junction",
+    "bus_stand": "Salem New Bus Stand",
+    "airport": "Salem Airport"
+  }
+}

@@ -1,0 +1,1068 @@
+{
+  "dataset_type": "mock_emergency_services",
+  "disclaimer": "All service names, coordinates, and hospital phone values are synthetic and created only for hackathon testing. Do not use them for real emergencies.",
+  "city_count": 53,
+  "service_count": 106,
+  "services": [
+    {
+      "service_id": "POLICE_001",
+      "city": "Delhi",
+      "type": "POLICE",
+      "name": "Delhi Central Police Station",
+      "latitude": 28.6199,
+      "longitude": 77.215,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_001",
+      "city": "Delhi",
+      "type": "HOSPITAL",
+      "name": "Delhi City Hospital",
+      "latitude": 28.6089,
+      "longitude": 77.213,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_002",
+      "city": "Mumbai",
+      "type": "POLICE",
+      "name": "Mumbai Central Police Station",
+      "latitude": 19.082,
+      "longitude": 72.8837,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_002",
+      "city": "Mumbai",
+      "type": "HOSPITAL",
+      "name": "Mumbai City Hospital",
+      "latitude": 19.071,
+      "longitude": 72.8817,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_003",
+      "city": "Bangalore",
+      "type": "POLICE",
+      "name": "Bangalore Central Police Station",
+      "latitude": 12.9776,
+      "longitude": 77.6006,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_003",
+      "city": "Bangalore",
+      "type": "HOSPITAL",
+      "name": "Bangalore City Hospital",
+      "latitude": 12.9666,
+      "longitude": 77.5986,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_004",
+      "city": "Chennai",
+      "type": "POLICE",
+      "name": "Chennai Central Police Station",
+      "latitude": 13.0887,
+      "longitude": 80.2767,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_004",
+      "city": "Chennai",
+      "type": "HOSPITAL",
+      "name": "Chennai City Hospital",
+      "latitude": 13.0777,
+      "longitude": 80.2747,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_005",
+      "city": "Kolkata",
+      "type": "POLICE",
+      "name": "Kolkata Central Police Station",
+      "latitude": 22.5786,
+      "longitude": 88.3699,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_005",
+      "city": "Kolkata",
+      "type": "HOSPITAL",
+      "name": "Kolkata City Hospital",
+      "latitude": 22.5676,
+      "longitude": 88.3679,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_006",
+      "city": "Hyderabad",
+      "type": "POLICE",
+      "name": "Hyderabad Central Police Station",
+      "latitude": 17.391,
+      "longitude": 78.4927,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_006",
+      "city": "Hyderabad",
+      "type": "HOSPITAL",
+      "name": "Hyderabad City Hospital",
+      "latitude": 17.38,
+      "longitude": 78.4907,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_007",
+      "city": "Pune",
+      "type": "POLICE",
+      "name": "Pune Central Police Station",
+      "latitude": 18.5264,
+      "longitude": 73.8627,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_007",
+      "city": "Pune",
+      "type": "HOSPITAL",
+      "name": "Pune City Hospital",
+      "latitude": 18.5154,
+      "longitude": 73.8607,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_008",
+      "city": "Ahmedabad",
+      "type": "POLICE",
+      "name": "Ahmedabad Central Police Station",
+      "latitude": 23.0285,
+      "longitude": 72.5774,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_008",
+      "city": "Ahmedabad",
+      "type": "HOSPITAL",
+      "name": "Ahmedabad City Hospital",
+      "latitude": 23.0175,
+      "longitude": 72.5754,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_009",
+      "city": "Jaipur",
+      "type": "POLICE",
+      "name": "Jaipur Central Police Station",
+      "latitude": 26.9184,
+      "longitude": 75.7933,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_009",
+      "city": "Jaipur",
+      "type": "HOSPITAL",
+      "name": "Jaipur City Hospital",
+      "latitude": 26.9074,
+      "longitude": 75.7913,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_010",
+      "city": "Surat",
+      "type": "POLICE",
+      "name": "Surat Central Police Station",
+      "latitude": 21.1762,
+      "longitude": 72.8371,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_010",
+      "city": "Surat",
+      "type": "HOSPITAL",
+      "name": "Surat City Hospital",
+      "latitude": 21.1652,
+      "longitude": 72.8351,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_011",
+      "city": "Lucknow",
+      "type": "POLICE",
+      "name": "Lucknow Central Police Station",
+      "latitude": 26.8527,
+      "longitude": 80.9522,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_011",
+      "city": "Lucknow",
+      "type": "HOSPITAL",
+      "name": "Lucknow City Hospital",
+      "latitude": 26.8417,
+      "longitude": 80.9502,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_012",
+      "city": "Kanpur",
+      "type": "POLICE",
+      "name": "Kanpur Central Police Station",
+      "latitude": 26.4559,
+      "longitude": 80.3379,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_012",
+      "city": "Kanpur",
+      "type": "HOSPITAL",
+      "name": "Kanpur City Hospital",
+      "latitude": 26.4449,
+      "longitude": 80.3359,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_013",
+      "city": "Nagpur",
+      "type": "POLICE",
+      "name": "Nagpur Central Police Station",
+      "latitude": 21.1518,
+      "longitude": 79.0942,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_013",
+      "city": "Nagpur",
+      "type": "HOSPITAL",
+      "name": "Nagpur City Hospital",
+      "latitude": 21.1408,
+      "longitude": 79.0922,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_014",
+      "city": "Indore",
+      "type": "POLICE",
+      "name": "Indore Central Police Station",
+      "latitude": 22.7256,
+      "longitude": 75.8637,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_014",
+      "city": "Indore",
+      "type": "HOSPITAL",
+      "name": "Indore City Hospital",
+      "latitude": 22.7146,
+      "longitude": 75.8617,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_015",
+      "city": "Bhopal",
+      "type": "POLICE",
+      "name": "Bhopal Central Police Station",
+      "latitude": 23.2659,
+      "longitude": 77.4186,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_015",
+      "city": "Bhopal",
+      "type": "HOSPITAL",
+      "name": "Bhopal City Hospital",
+      "latitude": 23.2549,
+      "longitude": 77.4166,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_016",
+      "city": "Patna",
+      "type": "POLICE",
+      "name": "Patna Central Police Station",
+      "latitude": 25.6001,
+      "longitude": 85.1436,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_016",
+      "city": "Patna",
+      "type": "HOSPITAL",
+      "name": "Patna City Hospital",
+      "latitude": 25.5891,
+      "longitude": 85.1416,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_017",
+      "city": "Ranchi",
+      "type": "POLICE",
+      "name": "Ranchi Central Police Station",
+      "latitude": 23.3501,
+      "longitude": 85.3156,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_017",
+      "city": "Ranchi",
+      "type": "HOSPITAL",
+      "name": "Ranchi City Hospital",
+      "latitude": 23.3391,
+      "longitude": 85.3136,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_018",
+      "city": "Bhubaneswar",
+      "type": "POLICE",
+      "name": "Bhubaneswar Central Police Station",
+      "latitude": 20.3021,
+      "longitude": 85.8305,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_018",
+      "city": "Bhubaneswar",
+      "type": "HOSPITAL",
+      "name": "Bhubaneswar City Hospital",
+      "latitude": 20.2911,
+      "longitude": 85.8285,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_019",
+      "city": "Guwahati",
+      "type": "POLICE",
+      "name": "Guwahati Central Police Station",
+      "latitude": 26.1505,
+      "longitude": 91.7422,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_019",
+      "city": "Guwahati",
+      "type": "HOSPITAL",
+      "name": "Guwahati City Hospital",
+      "latitude": 26.1395,
+      "longitude": 91.7402,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_020",
+      "city": "Chandigarh",
+      "type": "POLICE",
+      "name": "Chandigarh Central Police Station",
+      "latitude": 30.7393,
+      "longitude": 76.7854,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_020",
+      "city": "Chandigarh",
+      "type": "HOSPITAL",
+      "name": "Chandigarh City Hospital",
+      "latitude": 30.7283,
+      "longitude": 76.7834,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_021",
+      "city": "Dehradun",
+      "type": "POLICE",
+      "name": "Dehradun Central Police Station",
+      "latitude": 30.3225,
+      "longitude": 78.0382,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_021",
+      "city": "Dehradun",
+      "type": "HOSPITAL",
+      "name": "Dehradun City Hospital",
+      "latitude": 30.3115,
+      "longitude": 78.0362,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_022",
+      "city": "Amritsar",
+      "type": "POLICE",
+      "name": "Amritsar Central Police Station",
+      "latitude": 31.64,
+      "longitude": 74.8783,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_022",
+      "city": "Amritsar",
+      "type": "HOSPITAL",
+      "name": "Amritsar City Hospital",
+      "latitude": 31.629,
+      "longitude": 74.8763,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_023",
+      "city": "Ludhiana",
+      "type": "POLICE",
+      "name": "Ludhiana Central Police Station",
+      "latitude": 30.907,
+      "longitude": 75.8633,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_023",
+      "city": "Ludhiana",
+      "type": "HOSPITAL",
+      "name": "Ludhiana City Hospital",
+      "latitude": 30.896,
+      "longitude": 75.8613,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_024",
+      "city": "Jodhpur",
+      "type": "POLICE",
+      "name": "Jodhpur Central Police Station",
+      "latitude": 26.2449,
+      "longitude": 73.0303,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_024",
+      "city": "Jodhpur",
+      "type": "HOSPITAL",
+      "name": "Jodhpur City Hospital",
+      "latitude": 26.2339,
+      "longitude": 73.0283,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_025",
+      "city": "Udaipur",
+      "type": "POLICE",
+      "name": "Udaipur Central Police Station",
+      "latitude": 24.5914,
+      "longitude": 73.7185,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_025",
+      "city": "Udaipur",
+      "type": "HOSPITAL",
+      "name": "Udaipur City Hospital",
+      "latitude": 24.5804,
+      "longitude": 73.7165,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_026",
+      "city": "Vadodara",
+      "type": "POLICE",
+      "name": "Vadodara Central Police Station",
+      "latitude": 22.3132,
+      "longitude": 73.1872,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_026",
+      "city": "Vadodara",
+      "type": "HOSPITAL",
+      "name": "Vadodara City Hospital",
+      "latitude": 22.3022,
+      "longitude": 73.1852,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_027",
+      "city": "Rajkot",
+      "type": "POLICE",
+      "name": "Rajkot Central Police Station",
+      "latitude": 22.3099,
+      "longitude": 70.8082,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_027",
+      "city": "Rajkot",
+      "type": "HOSPITAL",
+      "name": "Rajkot City Hospital",
+      "latitude": 22.2989,
+      "longitude": 70.8062,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_028",
+      "city": "Nashik",
+      "type": "POLICE",
+      "name": "Nashik Central Police Station",
+      "latitude": 20.0035,
+      "longitude": 73.7958,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_028",
+      "city": "Nashik",
+      "type": "HOSPITAL",
+      "name": "Nashik City Hospital",
+      "latitude": 19.9925,
+      "longitude": 73.7938,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_029",
+      "city": "Aurangabad",
+      "type": "POLICE",
+      "name": "Aurangabad Central Police Station",
+      "latitude": 19.8822,
+      "longitude": 75.3493,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_029",
+      "city": "Aurangabad",
+      "type": "HOSPITAL",
+      "name": "Aurangabad City Hospital",
+      "latitude": 19.8712,
+      "longitude": 75.3473,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_030",
+      "city": "Goa",
+      "type": "POLICE",
+      "name": "Goa Central Police Station",
+      "latitude": 15.4969,
+      "longitude": 73.8338,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_030",
+      "city": "Goa",
+      "type": "HOSPITAL",
+      "name": "Goa City Hospital",
+      "latitude": 15.4859,
+      "longitude": 73.8318,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_031",
+      "city": "Mysore",
+      "type": "POLICE",
+      "name": "Mysore Central Police Station",
+      "latitude": 12.3018,
+      "longitude": 76.6454,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_031",
+      "city": "Mysore",
+      "type": "HOSPITAL",
+      "name": "Mysore City Hospital",
+      "latitude": 12.2908,
+      "longitude": 76.6434,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_032",
+      "city": "Mangalore",
+      "type": "POLICE",
+      "name": "Mangalore Central Police Station",
+      "latitude": 12.9201,
+      "longitude": 74.862,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_032",
+      "city": "Mangalore",
+      "type": "HOSPITAL",
+      "name": "Mangalore City Hospital",
+      "latitude": 12.9091,
+      "longitude": 74.86,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_033",
+      "city": "Coimbatore",
+      "type": "POLICE",
+      "name": "Coimbatore Central Police Station",
+      "latitude": 11.0228,
+      "longitude": 76.9618,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_033",
+      "city": "Coimbatore",
+      "type": "HOSPITAL",
+      "name": "Coimbatore City Hospital",
+      "latitude": 11.0118,
+      "longitude": 76.9598,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_034",
+      "city": "Madurai",
+      "type": "POLICE",
+      "name": "Madurai Central Police Station",
+      "latitude": 9.9312,
+      "longitude": 78.1258,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_034",
+      "city": "Madurai",
+      "type": "HOSPITAL",
+      "name": "Madurai City Hospital",
+      "latitude": 9.9202,
+      "longitude": 78.1238,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_035",
+      "city": "Salem",
+      "type": "POLICE",
+      "name": "Salem Central Police Station",
+      "latitude": 11.6703,
+      "longitude": 78.152,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_035",
+      "city": "Salem",
+      "type": "HOSPITAL",
+      "name": "Salem City Hospital",
+      "latitude": 11.6593,
+      "longitude": 78.15,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_036",
+      "city": "Tiruchirappalli",
+      "type": "POLICE",
+      "name": "Tiruchirappalli Central Police Station",
+      "latitude": 10.7965,
+      "longitude": 78.7107,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_036",
+      "city": "Tiruchirappalli",
+      "type": "HOSPITAL",
+      "name": "Tiruchirappalli City Hospital",
+      "latitude": 10.7855,
+      "longitude": 78.7087,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_037",
+      "city": "Kochi",
+      "type": "POLICE",
+      "name": "Kochi Central Police Station",
+      "latitude": 9.9372,
+      "longitude": 76.2733,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_037",
+      "city": "Kochi",
+      "type": "HOSPITAL",
+      "name": "Kochi City Hospital",
+      "latitude": 9.9262,
+      "longitude": 76.2713,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_038",
+      "city": "Thiruvananthapuram",
+      "type": "POLICE",
+      "name": "Thiruvananthapuram Central Police Station",
+      "latitude": 8.5301,
+      "longitude": 76.9426,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_038",
+      "city": "Thiruvananthapuram",
+      "type": "HOSPITAL",
+      "name": "Thiruvananthapuram City Hospital",
+      "latitude": 8.5191,
+      "longitude": 76.9406,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_039",
+      "city": "Kozhikode",
+      "type": "POLICE",
+      "name": "Kozhikode Central Police Station",
+      "latitude": 11.2648,
+      "longitude": 75.7864,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_039",
+      "city": "Kozhikode",
+      "type": "HOSPITAL",
+      "name": "Kozhikode City Hospital",
+      "latitude": 11.2538,
+      "longitude": 75.7844,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_040",
+      "city": "Vijayawada",
+      "type": "POLICE",
+      "name": "Vijayawada Central Police Station",
+      "latitude": 16.5122,
+      "longitude": 80.654,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_040",
+      "city": "Vijayawada",
+      "type": "HOSPITAL",
+      "name": "Vijayawada City Hospital",
+      "latitude": 16.5012,
+      "longitude": 80.652,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_041",
+      "city": "Visakhapatnam",
+      "type": "POLICE",
+      "name": "Visakhapatnam Central Police Station",
+      "latitude": 17.6928,
+      "longitude": 83.2245,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_041",
+      "city": "Visakhapatnam",
+      "type": "HOSPITAL",
+      "name": "Visakhapatnam City Hospital",
+      "latitude": 17.6818,
+      "longitude": 83.2225,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_042",
+      "city": "Warangal",
+      "type": "POLICE",
+      "name": "Warangal Central Police Station",
+      "latitude": 17.9749,
+      "longitude": 79.6001,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_042",
+      "city": "Warangal",
+      "type": "HOSPITAL",
+      "name": "Warangal City Hospital",
+      "latitude": 17.9639,
+      "longitude": 79.5981,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_043",
+      "city": "Tirupati",
+      "type": "POLICE",
+      "name": "Tirupati Central Police Station",
+      "latitude": 13.6348,
+      "longitude": 79.4252,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_043",
+      "city": "Tirupati",
+      "type": "HOSPITAL",
+      "name": "Tirupati City Hospital",
+      "latitude": 13.6238,
+      "longitude": 79.4232,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_044",
+      "city": "Raipur",
+      "type": "POLICE",
+      "name": "Raipur Central Police Station",
+      "latitude": 21.2574,
+      "longitude": 81.6356,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_044",
+      "city": "Raipur",
+      "type": "HOSPITAL",
+      "name": "Raipur City Hospital",
+      "latitude": 21.2464,
+      "longitude": 81.6336,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_045",
+      "city": "Jamshedpur",
+      "type": "POLICE",
+      "name": "Jamshedpur Central Police Station",
+      "latitude": 22.8106,
+      "longitude": 86.2089,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_045",
+      "city": "Jamshedpur",
+      "type": "HOSPITAL",
+      "name": "Jamshedpur City Hospital",
+      "latitude": 22.7996,
+      "longitude": 86.2069,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_046",
+      "city": "Varanasi",
+      "type": "POLICE",
+      "name": "Varanasi Central Police Station",
+      "latitude": 25.3236,
+      "longitude": 82.9799,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_046",
+      "city": "Varanasi",
+      "type": "HOSPITAL",
+      "name": "Varanasi City Hospital",
+      "latitude": 25.3126,
+      "longitude": 82.9779,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_047",
+      "city": "Agra",
+      "type": "POLICE",
+      "name": "Agra Central Police Station",
+      "latitude": 27.1827,
+      "longitude": 78.0141,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_047",
+      "city": "Agra",
+      "type": "HOSPITAL",
+      "name": "Agra City Hospital",
+      "latitude": 27.1717,
+      "longitude": 78.0121,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_048",
+      "city": "Meerut",
+      "type": "POLICE",
+      "name": "Meerut Central Police Station",
+      "latitude": 28.9905,
+      "longitude": 77.7124,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_048",
+      "city": "Meerut",
+      "type": "HOSPITAL",
+      "name": "Meerut City Hospital",
+      "latitude": 28.9795,
+      "longitude": 77.7104,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_049",
+      "city": "Noida",
+      "type": "POLICE",
+      "name": "Noida Central Police Station",
+      "latitude": 28.5415,
+      "longitude": 77.397,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_049",
+      "city": "Noida",
+      "type": "HOSPITAL",
+      "name": "Noida City Hospital",
+      "latitude": 28.5305,
+      "longitude": 77.395,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_050",
+      "city": "Gurugram",
+      "type": "POLICE",
+      "name": "Gurugram Central Police Station",
+      "latitude": 28.4655,
+      "longitude": 77.0326,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_050",
+      "city": "Gurugram",
+      "type": "HOSPITAL",
+      "name": "Gurugram City Hospital",
+      "latitude": 28.4545,
+      "longitude": 77.0306,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_051",
+      "city": "Srinagar",
+      "type": "POLICE",
+      "name": "Srinagar Central Police Station",
+      "latitude": 34.0897,
+      "longitude": 74.8033,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_051",
+      "city": "Srinagar",
+      "type": "HOSPITAL",
+      "name": "Srinagar City Hospital",
+      "latitude": 34.0787,
+      "longitude": 74.8013,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_052",
+      "city": "Jammu",
+      "type": "POLICE",
+      "name": "Jammu Central Police Station",
+      "latitude": 32.7326,
+      "longitude": 74.863,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_052",
+      "city": "Jammu",
+      "type": "HOSPITAL",
+      "name": "Jammu City Hospital",
+      "latitude": 32.7216,
+      "longitude": 74.861,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "POLICE_053",
+      "city": "Shimla",
+      "type": "POLICE",
+      "name": "Shimla Central Police Station",
+      "latitude": 31.1108,
+      "longitude": 77.1794,
+      "phone": "112",
+      "data_source": "synthetic_hackathon_demo"
+    },
+    {
+      "service_id": "HOSPITAL_053",
+      "city": "Shimla",
+      "type": "HOSPITAL",
+      "name": "Shimla City Hospital",
+      "latitude": 31.0998,
+      "longitude": 77.1774,
+      "phone": "MOCK_HOSPITAL_NUMBER",
+      "data_source": "synthetic_hackathon_demo"
+    }
+  ]
+}

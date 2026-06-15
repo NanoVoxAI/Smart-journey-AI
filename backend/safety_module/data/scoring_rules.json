@@ -1,0 +1,36 @@
+{
+  "starting_score": 100,
+  "general_transport_penalties": {
+    "Train": 3,
+    "Flight": 0,
+    "Metro": 0,
+    "Bus": 5,
+    "Cab": 7,
+    "Bike": 15,
+    "Unknown": 5
+  },
+  "time_penalties": {
+    "night_start": 10,
+    "night_arrival": 8,
+    "long_duration": 3
+  },
+  "long_duration_hours": 10,
+  "risk_levels": {
+    "LOW": {
+      "minimum": 80,
+      "maximum": 100
+    },
+    "MODERATE": {
+      "minimum": 60,
+      "maximum": 79
+    },
+    "HIGH": {
+      "minimum": 40,
+      "maximum": 59
+    },
+    "CRITICAL": {
+      "minimum": 0,
+      "maximum": 39
+    }
+  }
+}

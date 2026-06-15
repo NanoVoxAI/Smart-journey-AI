@@ -1,0 +1,662 @@
+{
+  "Bangalore": [
+    {
+      "name": "Empire Restaurant",
+      "cuisine": "South Indian",
+      "avg_cost": 400
+    },
+    {
+      "name": "Meghana Foods",
+      "cuisine": "Biryani",
+      "avg_cost": 600
+    },
+    {
+      "name": "Beijing Bites",
+      "cuisine": "Chinese",
+      "avg_cost": 700
+    },
+    {
+      "name": "Barbeque Nation",
+      "cuisine": "Multi Cuisine",
+      "avg_cost": 1200
+    },
+    {
+      "name": "Cafe Coffee Day",
+      "cuisine": "Cafe",
+      "avg_cost": 350
+    }
+  ],
+  "Chennai": [
+    {
+      "name": "Murugan Idli Shop",
+      "cuisine": "South Indian",
+      "avg_cost": 300
+    },
+    {
+      "name": "Anjappar",
+      "cuisine": "Chettinad",
+      "avg_cost": 600
+    },
+    {
+      "name": "Mainland China",
+      "cuisine": "Chinese",
+      "avg_cost": 800
+    },
+    {
+      "name": "Barbeque Nation",
+      "cuisine": "Multi Cuisine",
+      "avg_cost": 1200
+    },
+    {
+      "name": "Starbucks",
+      "cuisine": "Cafe",
+      "avg_cost": 450
+    }
+  ],
+  "Mumbai": [
+    {
+      "name": "Bademiya",
+      "cuisine": "Mughlai",
+      "avg_cost": 600
+    },
+    {
+      "name": "Trishna",
+      "cuisine": "Seafood",
+      "avg_cost": 1200
+    },
+    {
+      "name": "Mainland China",
+      "cuisine": "Chinese",
+      "avg_cost": 1000
+    },
+    {
+      "name": "Barbeque Nation",
+      "cuisine": "Multi Cuisine",
+      "avg_cost": 1300
+    },
+    {
+      "name": "Starbucks",
+      "cuisine": "Cafe",
+      "avg_cost": 500
+    }
+  ],
+  "Delhi": [
+    {
+      "name": "Karim's",
+      "cuisine": "North Indian",
+      "avg_cost": 500
+    },
+    {
+      "name": "Pind Balluchi",
+      "cuisine": "Punjabi",
+      "avg_cost": 700
+    },
+    {
+      "name": "Moti Mahal",
+      "cuisine": "North Indian",
+      "avg_cost": 800
+    },
+    {
+      "name": "Mainland China",
+      "cuisine": "Chinese",
+      "avg_cost": 1200
+    },
+    {
+      "name": "Cafe Delhi Heights",
+      "cuisine": "Cafe",
+      "avg_cost": 600
+    }
+  ],
+  "Hyderabad": [
+    {
+      "name": "Paradise Biryani",
+      "cuisine": "Biryani",
+      "avg_cost": 600
+    },
+    {
+      "name": "Chutneys",
+      "cuisine": "South Indian",
+      "avg_cost": 450
+    },
+    {
+      "name": "Mainland China",
+      "cuisine": "Chinese",
+      "avg_cost": 850
+    },
+    {
+      "name": "AB's Absolute Barbecues",
+      "cuisine": "Multi Cuisine",
+      "avg_cost": 1300
+    },
+    {
+      "name": "Cafe Niloufer",
+      "cuisine": "Cafe",
+      "avg_cost": 300
+    }
+  ],
+  "Coimbatore": [
+    {
+      "name": "Annapoorna",
+      "cuisine": "South Indian",
+      "avg_cost": 300
+    },
+    {
+      "name": "Hari Bhavanam",
+      "cuisine": "South Indian",
+      "avg_cost": 600
+    },
+    {
+      "name": "Barbeque Nation",
+      "cuisine": "BBQ",
+      "avg_cost": 1000
+    },
+    {
+      "name": "The French Door",
+      "cuisine": "Cafe",
+      "avg_cost": 700
+    },
+    {
+      "name": "Kites Cafe",
+      "cuisine": "Chinese",
+      "avg_cost": 500
+    }
+  ],
+  "Madurai": [
+    {
+      "name": "Murugan Idli Shop",
+      "cuisine": "South Indian",
+      "avg_cost": 300
+    },
+    {
+      "name": "Konar Kadai",
+      "cuisine": "Chettinad",
+      "avg_cost": 600
+    },
+    {
+      "name": "Temple City Restaurant",
+      "cuisine": "South Indian",
+      "avg_cost": 500
+    },
+    {
+      "name": "Amika Hotel Restaurant",
+      "cuisine": "Multi Cuisine",
+      "avg_cost": 800
+    },
+    {
+      "name": "Pizza Hut",
+      "cuisine": "Fast Food",
+      "avg_cost": 500
+    }
+  ],
+  "Kochi": [
+    {
+      "name": "Dhe Puttu",
+      "cuisine": "Kerala",
+      "avg_cost": 400
+    },
+    {
+      "name": "Paragon Restaurant",
+      "cuisine": "Malabar",
+      "avg_cost": 700
+    },
+    {
+      "name": "Alibaba & 41 Dishes",
+      "cuisine": "Chinese",
+      "avg_cost": 900
+    },
+    {
+      "name": "Fort House Restaurant",
+      "cuisine": "Seafood",
+      "avg_cost": 1200
+    },
+    {
+      "name": "Cafe 17",
+      "cuisine": "Cafe",
+      "avg_cost": 600
+    }
+  ],
+  "Mysore": [
+    {
+      "name": "Mylari",
+      "cuisine": "South Indian",
+      "avg_cost": 250
+    },
+    {
+      "name": "RRR Restaurant",
+      "cuisine": "Andhra",
+      "avg_cost": 600
+    },
+    {
+      "name": "Oyster Bay",
+      "cuisine": "Chinese",
+      "avg_cost": 900
+    },
+    {
+      "name": "The Old House",
+      "cuisine": "Cafe",
+      "avg_cost": 700
+    },
+    {
+      "name": "Green Heritage",
+      "cuisine": "South Indian",
+      "avg_cost": 500
+    }
+  ],
+  "Pune": [
+    {
+      "name": "Vaishali",
+      "cuisine": "South Indian",
+      "avg_cost": 400
+    },
+    {
+      "name": "Barbeque Nation",
+      "cuisine": "BBQ",
+      "avg_cost": 1000
+    },
+    {
+      "name": "Mainland China",
+      "cuisine": "Chinese",
+      "avg_cost": 1200
+    },
+    {
+      "name": "Cafe Goodluck",
+      "cuisine": "Cafe",
+      "avg_cost": 500
+    },
+    {
+      "name": "Shabree",
+      "cuisine": "Maharashtrian",
+      "avg_cost": 700
+    }
+  ],
+  "Ahmedabad": [
+    {
+      "name": "Agashiye",
+      "cuisine": "Gujarati",
+      "avg_cost": 800
+    },
+    {
+      "name": "Gordhan Thal",
+      "cuisine": "Gujarati",
+      "avg_cost": 700
+    },
+    {
+      "name": "Barbeque Nation",
+      "cuisine": "BBQ",
+      "avg_cost": 1000
+    },
+    {
+      "name": "Tomato's",
+      "cuisine": "Cafe",
+      "avg_cost": 600
+    },
+    {
+      "name": "Mainland China",
+      "cuisine": "Chinese",
+      "avg_cost": 1200
+    }
+  ],
+  "Jaipur": [
+    {
+      "name": "LMB",
+      "cuisine": "Rajasthani",
+      "avg_cost": 500
+    },
+    {
+      "name": "Handi Restaurant",
+      "cuisine": "North Indian",
+      "avg_cost": 700
+    },
+    {
+      "name": "Bar Palladio",
+      "cuisine": "Cafe",
+      "avg_cost": 1000
+    },
+    {
+      "name": "Dragon House",
+      "cuisine": "Chinese",
+      "avg_cost": 900
+    },
+    {
+      "name": "Chokhi Dhani",
+      "cuisine": "Rajasthani",
+      "avg_cost": 1200
+    }
+  ],
+  "Lucknow": [
+    {
+      "name": "Tunday Kababi",
+      "cuisine": "Awadhi",
+      "avg_cost": 400
+    },
+    {
+      "name": "Royal Cafe",
+      "cuisine": "North Indian",
+      "avg_cost": 600
+    },
+    {
+      "name": "Moti Mahal",
+      "cuisine": "North Indian",
+      "avg_cost": 800
+    },
+    {
+      "name": "Mainland China",
+      "cuisine": "Chinese",
+      "avg_cost": 1200
+    },
+    {
+      "name": "Cafe Repertwahr",
+      "cuisine": "Cafe",
+      "avg_cost": 500
+    }
+  ],
+  "Chandigarh": [
+    {
+      "name": "Pal Dhaba",
+      "cuisine": "Punjabi",
+      "avg_cost": 500
+    },
+    {
+      "name": "Nik Baker's",
+      "cuisine": "Cafe",
+      "avg_cost": 600
+    },
+    {
+      "name": "Virgin Courtyard",
+      "cuisine": "Italian",
+      "avg_cost": 1200
+    },
+    {
+      "name": "Mainland China",
+      "cuisine": "Chinese",
+      "avg_cost": 1200
+    },
+    {
+      "name": "Barbeque Nation",
+      "cuisine": "BBQ",
+      "avg_cost": 1000
+    }
+  ],
+  "Kolkata": [
+    {
+      "name": "Arsalan",
+      "cuisine": "Biryani",
+      "avg_cost": 500
+    },
+    {
+      "name": "Peter Cat",
+      "cuisine": "Continental",
+      "avg_cost": 800
+    },
+    {
+      "name": "6 Ballygunge Place",
+      "cuisine": "Bengali",
+      "avg_cost": 900
+    },
+    {
+      "name": "Mainland China",
+      "cuisine": "Chinese",
+      "avg_cost": 1200
+    },
+    {
+      "name": "Flurys",
+      "cuisine": "Cafe",
+      "avg_cost": 600
+    }
+  ],
+  "Patna": [
+    {
+      "name": "Bansi Vihar",
+      "cuisine": "South Indian",
+      "avg_cost": 300
+    },
+    {
+      "name": "Pind Balluchi",
+      "cuisine": "Punjabi",
+      "avg_cost": 700
+    },
+    {
+      "name": "Mainland China",
+      "cuisine": "Chinese",
+      "avg_cost": 1200
+    },
+    {
+      "name": "Cafe Hideout",
+      "cuisine": "Cafe",
+      "avg_cost": 500
+    },
+    {
+      "name": "Kapil Dev's Elevens",
+      "cuisine": "Multi Cuisine",
+      "avg_cost": 900
+    }
+  ],
+  "Bhubaneswar": [
+    {
+      "name": "Dalma",
+      "cuisine": "Odia",
+      "avg_cost": 400
+    },
+    {
+      "name": "Mainland China",
+      "cuisine": "Chinese",
+      "avg_cost": 1200
+    },
+    {
+      "name": "Barbeque Nation",
+      "cuisine": "BBQ",
+      "avg_cost": 1000
+    },
+    {
+      "name": "Cafe Coffee Day",
+      "cuisine": "Cafe",
+      "avg_cost": 400
+    },
+    {
+      "name": "Nakli Dhaba",
+      "cuisine": "North Indian",
+      "avg_cost": 700
+    }
+  ],
+  "Visakhapatnam": [
+    {
+      "name": "Venkatadri Vantillu",
+      "cuisine": "Andhra",
+      "avg_cost": 500
+    },
+    {
+      "name": "Dharani",
+      "cuisine": "South Indian",
+      "avg_cost": 400
+    },
+    {
+      "name": "Barbeque Nation",
+      "cuisine": "BBQ",
+      "avg_cost": 1000
+    },
+    {
+      "name": "Mainland China",
+      "cuisine": "Chinese",
+      "avg_cost": 1200
+    },
+    {
+      "name": "Bean Board",
+      "cuisine": "Cafe",
+      "avg_cost": 500
+    }
+  ],
+  "Dehradun": [
+    {
+      "name": "Orchard",
+      "cuisine": "North Indian",
+      "avg_cost": 700
+    },
+    {
+      "name": "Black Pepper",
+      "cuisine": "Chinese",
+      "avg_cost": 900
+    },
+    {
+      "name": "Cafe De Piccolo",
+      "cuisine": "Cafe",
+      "avg_cost": 500
+    },
+    {
+      "name": "Barbeque Nation",
+      "cuisine": "BBQ",
+      "avg_cost": 1000
+    },
+    {
+      "name": "Punjab Grill",
+      "cuisine": "Punjabi",
+      "avg_cost": 800
+    }
+  ],
+  "Goa": [
+    {
+      "name": "Fisherman's Wharf",
+      "cuisine": "Seafood",
+      "avg_cost": 1000
+    },
+    {
+      "name": "Martin's Corner",
+      "cuisine": "Goan",
+      "avg_cost": 1200
+    },
+    {
+      "name": "Thalassa",
+      "cuisine": "Greek",
+      "avg_cost": 1500
+    },
+    {
+      "name": "Cafe Chocolatti",
+      "cuisine": "Cafe",
+      "avg_cost": 600
+    },
+    {
+      "name": "Barbeque Nation",
+      "cuisine": "BBQ",
+      "avg_cost": 1000
+    }
+  ],
+  "Nagpur": [
+    {
+      "name": "Haldiram's",
+      "cuisine": "North Indian",
+      "avg_cost": 400
+    },
+    {
+      "name": "Barbeque Nation",
+      "cuisine": "BBQ",
+      "avg_cost": 1000
+    },
+    {
+      "name": "Mainland China",
+      "cuisine": "Chinese",
+      "avg_cost": 1200
+    },
+    {
+      "name": "Corridor Seven",
+      "cuisine": "Cafe",
+      "avg_cost": 500
+    },
+    {
+      "name": "Ashoka Restaurant",
+      "cuisine": "Maharashtrian",
+      "avg_cost": 600
+    }
+  ],
+  "Indore": [
+    {
+      "name": "56 Dukan",
+      "cuisine": "Street Food",
+      "avg_cost": 300
+    },
+    {
+      "name": "Nafees",
+      "cuisine": "Mughlai",
+      "avg_cost": 700
+    },
+    {
+      "name": "Little Monk",
+      "cuisine": "Cafe",
+      "avg_cost": 600
+    },
+    {
+      "name": "Barbeque Nation",
+      "cuisine": "BBQ",
+      "avg_cost": 1000
+    },
+    {
+      "name": "Mainland China",
+      "cuisine": "Chinese",
+      "avg_cost": 1200
+    }
+  ],
+  "Trichy": [
+    {
+      "name": "Banana Leaf",
+      "cuisine": "South Indian",
+      "avg_cost": 350
+    },
+    {
+      "name": "Shri Sangeethas",
+      "cuisine": "South Indian",
+      "avg_cost": 300
+    },
+    {
+      "name": "Barbeque Nation",
+      "cuisine": "BBQ",
+      "avg_cost": 1000
+    },
+    {
+      "name": "Cafe U",
+      "cuisine": "Cafe",
+      "avg_cost": 500
+    },
+    {
+      "name": "The Great Kabab Factory",
+      "cuisine": "North Indian",
+      "avg_cost": 900
+    }
+  ],
+  "Varanasi": [
+    {
+      "name": "Kashi Chat Bhandar",
+      "cuisine": "Street Food",
+      "avg_cost": 200
+    },
+    {
+      "name": "Baati Chokha",
+      "cuisine": "North Indian",
+      "avg_cost": 500
+    },
+    {
+      "name": "Open Hand Cafe",
+      "cuisine": "Cafe",
+      "avg_cost": 600
+    },
+    {
+      "name": "Barbeque Nation",
+      "cuisine": "BBQ",
+      "avg_cost": 1000
+    },
+    {
+      "name": "The Great Kabab Factory",
+      "cuisine": "North Indian",
+      "avg_cost": 900
+    }
+  ],
+  "Salem": [
+    {
+      "name": "Sri Saravana Bhavan",
+      "cuisine": "South Indian",
+      "avg_cost": 300
+    },
+    {
+      "name": "Barbeque Nation Salem",
+      "cuisine": "Multi Cuisine",
+      "avg_cost": 900
+    }
+  ]
+}

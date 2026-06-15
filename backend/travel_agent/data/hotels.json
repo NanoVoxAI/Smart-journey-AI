@@ -1,0 +1,640 @@
+{
+  "Bangalore": [
+    {
+      "name": "Treebo Raj Premier",
+      "category": "Budget",
+      "cost": 1800,
+      "rating": 4.1
+    },
+    {
+      "name": "Lemon Tree Hotel",
+      "category": "Mid-range",
+      "cost": 4200,
+      "rating": 4.3
+    },
+    {
+      "name": "Ibis Bengaluru",
+      "category": "Premium",
+      "cost": 6500,
+      "rating": 4.5
+    },
+    {
+      "name": "The Leela Palace Bengaluru",
+      "category": "Luxury",
+      "cost": 18000,
+      "rating": 4.9
+    }
+  ],
+  "Chennai": [
+    {
+      "name": "Treebo Nestlay",
+      "category": "Budget",
+      "cost": 1900,
+      "rating": 4.1
+    },
+    {
+      "name": "Zone by The Park",
+      "category": "Mid-range",
+      "cost": 4000,
+      "rating": 4.3
+    },
+    {
+      "name": "Radisson Blu Chennai",
+      "category": "Premium",
+      "cost": 7000,
+      "rating": 4.5
+    },
+    {
+      "name": "ITC Grand Chola",
+      "category": "Luxury",
+      "cost": 17000,
+      "rating": 4.9
+    }
+  ],
+  "Mumbai": [
+    {
+      "name": "Ginger Mumbai",
+      "category": "Budget",
+      "cost": 2300,
+      "rating": 4.0
+    },
+    {
+      "name": "Lemon Tree Mumbai",
+      "category": "Mid-range",
+      "cost": 4800,
+      "rating": 4.3
+    },
+    {
+      "name": "Trident Nariman Point",
+      "category": "Premium",
+      "cost": 9000,
+      "rating": 4.7
+    },
+    {
+      "name": "The Taj Mahal Palace",
+      "category": "Luxury",
+      "cost": 22000,
+      "rating": 4.9
+    }
+  ],
+  "Delhi": [
+    {
+      "name": "Bloomrooms",
+      "category": "Budget",
+      "cost": 2200,
+      "rating": 4.2
+    },
+    {
+      "name": "Lemon Tree Premier",
+      "category": "Mid-range",
+      "cost": 4500,
+      "rating": 4.4
+    },
+    {
+      "name": "Taj Palace",
+      "category": "Premium",
+      "cost": 8500,
+      "rating": 4.8
+    },
+    {
+      "name": "The Leela Palace New Delhi",
+      "category": "Luxury",
+      "cost": 20000,
+      "rating": 4.9
+    }
+  ],
+  "Hyderabad": [
+    {
+      "name": "Treebo Trend Address Inn",
+      "category": "Budget",
+      "cost": 1800,
+      "rating": 4.1
+    },
+    {
+      "name": "Hotel Avasa",
+      "category": "Mid-range",
+      "cost": 4500,
+      "rating": 4.4
+    },
+    {
+      "name": "Marriott Hyderabad",
+      "category": "Premium",
+      "cost": 8000,
+      "rating": 4.6
+    },
+    {
+      "name": "Taj Falaknuma Palace",
+      "category": "Luxury",
+      "cost": 25000,
+      "rating": 5.0
+    }
+  ],
+  "Coimbatore": [
+    {
+      "name": "Hotel Park Elanza",
+      "category": "Budget",
+      "cost": 1800,
+      "rating": 4.1
+    },
+    {
+      "name": "Zone Connect Coimbatore",
+      "category": "Mid-range",
+      "cost": 3500,
+      "rating": 4.3
+    },
+    {
+      "name": "Vivanta Coimbatore",
+      "category": "Premium",
+      "cost": 7500,
+      "rating": 4.7
+    },
+    {
+      "name": "The Residency Towers Coimbatore",
+      "category": "Luxury",
+      "cost": 14000,
+      "rating": 4.8
+    }
+  ],
+  "Madurai": [
+    {
+      "name": "Hotel Supreme",
+      "category": "Budget",
+      "cost": 1800,
+      "rating": 4.1
+    },
+    {
+      "name": "Poppys Hotel",
+      "category": "Mid-range",
+      "cost": 3800,
+      "rating": 4.3
+    },
+    {
+      "name": "Heritage Madurai",
+      "category": "Premium",
+      "cost": 7800,
+      "rating": 4.7
+    },
+    {
+      "name": "Courtyard by Marriott Madurai",
+      "category": "Luxury",
+      "cost": 14000,
+      "rating": 4.8
+    }
+  ],
+  "Kochi": [
+    {
+      "name": "Ginger Kochi",
+      "category": "Budget",
+      "cost": 2200,
+      "rating": 4.1
+    },
+    {
+      "name": "Holiday Inn Kochi",
+      "category": "Mid-range",
+      "cost": 4500,
+      "rating": 4.4
+    },
+    {
+      "name": "Crowne Plaza Kochi",
+      "category": "Premium",
+      "cost": 8500,
+      "rating": 4.7
+    },
+    {
+      "name": "Taj Malabar Resort & Spa",
+      "category": "Luxury",
+      "cost": 17000,
+      "rating": 4.9
+    }
+  ],
+  "Mysore": [
+    {
+      "name": "Roopa Elite",
+      "category": "Budget",
+      "cost": 2000,
+      "rating": 4.1
+    },
+    {
+      "name": "Sandesh The Prince",
+      "category": "Mid-range",
+      "cost": 4200,
+      "rating": 4.4
+    },
+    {
+      "name": "Royal Orchid Metropole",
+      "category": "Premium",
+      "cost": 8000,
+      "rating": 4.6
+    },
+    {
+      "name": "Radisson Blu Plaza Mysore",
+      "category": "Luxury",
+      "cost": 15000,
+      "rating": 4.8
+    }
+  ],
+  "Pune": [
+    {
+      "name": "Ginger Pune",
+      "category": "Budget",
+      "cost": 2200,
+      "rating": 4.1
+    },
+    {
+      "name": "Lemon Tree Pune",
+      "category": "Mid-range",
+      "cost": 4500,
+      "rating": 4.3
+    },
+    {
+      "name": "Hyatt Pune",
+      "category": "Premium",
+      "cost": 8500,
+      "rating": 4.7
+    },
+    {
+      "name": "JW Marriott Pune",
+      "category": "Luxury",
+      "cost": 18000,
+      "rating": 4.9
+    }
+  ],
+  "Ahmedabad": [
+    {
+      "name": "Hotel Nalanda",
+      "category": "Budget",
+      "cost": 2000,
+      "rating": 4.1
+    },
+    {
+      "name": "Fortune Landmark",
+      "category": "Mid-range",
+      "cost": 4200,
+      "rating": 4.3
+    },
+    {
+      "name": "Hyatt Ahmedabad",
+      "category": "Premium",
+      "cost": 8500,
+      "rating": 4.7
+    },
+    {
+      "name": "ITC Narmada",
+      "category": "Luxury",
+      "cost": 18000,
+      "rating": 4.9
+    }
+  ],
+  "Jaipur": [
+    {
+      "name": "Hotel Pearl Palace",
+      "category": "Budget",
+      "cost": 1800,
+      "rating": 4.2
+    },
+    {
+      "name": "Lemon Tree Jaipur",
+      "category": "Mid-range",
+      "cost": 4200,
+      "rating": 4.4
+    },
+    {
+      "name": "Hilton Jaipur",
+      "category": "Premium",
+      "cost": 8500,
+      "rating": 4.7
+    },
+    {
+      "name": "Rambagh Palace",
+      "category": "Luxury",
+      "cost": 25000,
+      "rating": 5.0
+    }
+  ],
+  "Lucknow": [
+    {
+      "name": "Hotel Arif Castles",
+      "category": "Budget",
+      "cost": 2000,
+      "rating": 4.1
+    },
+    {
+      "name": "Fortune Park BBD",
+      "category": "Mid-range",
+      "cost": 4200,
+      "rating": 4.3
+    },
+    {
+      "name": "Novotel Lucknow",
+      "category": "Premium",
+      "cost": 8500,
+      "rating": 4.6
+    },
+    {
+      "name": "Taj Mahal Lucknow",
+      "category": "Luxury",
+      "cost": 18000,
+      "rating": 4.9
+    }
+  ],
+  "Chandigarh": [
+    {
+      "name": "Hotel Shivalikview",
+      "category": "Budget",
+      "cost": 2200,
+      "rating": 4.1
+    },
+    {
+      "name": "Lemon Tree Chandigarh",
+      "category": "Mid-range",
+      "cost": 4500,
+      "rating": 4.4
+    },
+    {
+      "name": "Hyatt Centric Chandigarh",
+      "category": "Premium",
+      "cost": 9000,
+      "rating": 4.7
+    },
+    {
+      "name": "JW Marriott Chandigarh",
+      "category": "Luxury",
+      "cost": 19000,
+      "rating": 4.9
+    }
+  ],
+  "Kolkata": [
+    {
+      "name": "Treebo Globe International",
+      "category": "Budget",
+      "cost": 2200,
+      "rating": 4.1
+    },
+    {
+      "name": "Kenilworth Hotel",
+      "category": "Mid-range",
+      "cost": 4500,
+      "rating": 4.4
+    },
+    {
+      "name": "The Lalit Great Eastern",
+      "category": "Premium",
+      "cost": 8500,
+      "rating": 4.7
+    },
+    {
+      "name": "ITC Royal Bengal",
+      "category": "Luxury",
+      "cost": 20000,
+      "rating": 4.9
+    }
+  ],
+  "Patna": [
+    {
+      "name": "Hotel Chanakya",
+      "category": "Budget",
+      "cost": 2200,
+      "rating": 4.1
+    },
+    {
+      "name": "Lemon Tree Premier Patna",
+      "category": "Mid-range",
+      "cost": 4500,
+      "rating": 4.4
+    },
+    {
+      "name": "Hotel Maurya",
+      "category": "Premium",
+      "cost": 8000,
+      "rating": 4.6
+    },
+    {
+      "name": "Taj City Centre Patna",
+      "category": "Luxury",
+      "cost": 17000,
+      "rating": 4.8
+    }
+  ],
+  "Bhubaneswar": [
+    {
+      "name": "Hotel Pushpak",
+      "category": "Budget",
+      "cost": 2000,
+      "rating": 4.1
+    },
+    {
+      "name": "Ginger Bhubaneswar",
+      "category": "Mid-range",
+      "cost": 4200,
+      "rating": 4.3
+    },
+    {
+      "name": "Mayfair Lagoon",
+      "category": "Premium",
+      "cost": 9000,
+      "rating": 4.8
+    },
+    {
+      "name": "Welcomhotel Bhubaneswar",
+      "category": "Luxury",
+      "cost": 17000,
+      "rating": 4.9
+    }
+  ],
+  "Visakhapatnam": [
+    {
+      "name": "Daspalla Hotel",
+      "category": "Budget",
+      "cost": 2200,
+      "rating": 4.2
+    },
+    {
+      "name": "Fairfield by Marriott",
+      "category": "Mid-range",
+      "cost": 4500,
+      "rating": 4.4
+    },
+    {
+      "name": "Novotel Visakhapatnam",
+      "category": "Premium",
+      "cost": 8500,
+      "rating": 4.7
+    },
+    {
+      "name": "The Park Visakhapatnam",
+      "category": "Luxury",
+      "cost": 16000,
+      "rating": 4.8
+    }
+  ],
+  "Dehradun": [
+    {
+      "name": "Hotel Madhuban",
+      "category": "Budget",
+      "cost": 2200,
+      "rating": 4.2
+    },
+    {
+      "name": "Lemon Tree Dehradun",
+      "category": "Mid-range",
+      "cost": 4500,
+      "rating": 4.4
+    },
+    {
+      "name": "Hyatt Centric Dehradun",
+      "category": "Premium",
+      "cost": 9000,
+      "rating": 4.7
+    },
+    {
+      "name": "JW Marriott Mussoorie",
+      "category": "Luxury",
+      "cost": 20000,
+      "rating": 4.9
+    }
+  ],
+  "Goa": [
+    {
+      "name": "Ginger Goa",
+      "category": "Budget",
+      "cost": 2500,
+      "rating": 4.1
+    },
+    {
+      "name": "Keys Select Goa",
+      "category": "Mid-range",
+      "cost": 5000,
+      "rating": 4.3
+    },
+    {
+      "name": "Novotel Goa Resort",
+      "category": "Premium",
+      "cost": 9500,
+      "rating": 4.7
+    },
+    {
+      "name": "Taj Exotica Goa",
+      "category": "Luxury",
+      "cost": 22000,
+      "rating": 4.9
+    }
+  ],
+  "Nagpur": [
+    {
+      "name": "Hotel Centre Point",
+      "category": "Budget",
+      "cost": 2200,
+      "rating": 4.2
+    },
+    {
+      "name": "The Majestic Manor",
+      "category": "Mid-range",
+      "cost": 4500,
+      "rating": 4.4
+    },
+    {
+      "name": "Le Meridien Nagpur",
+      "category": "Premium",
+      "cost": 8500,
+      "rating": 4.7
+    },
+    {
+      "name": "Radisson Blu Nagpur",
+      "category": "Luxury",
+      "cost": 17000,
+      "rating": 4.9
+    }
+  ],
+  "Indore": [
+    {
+      "name": "Hotel President",
+      "category": "Budget",
+      "cost": 2000,
+      "rating": 4.1
+    },
+    {
+      "name": "Effotel Indore",
+      "category": "Mid-range",
+      "cost": 4200,
+      "rating": 4.3
+    },
+    {
+      "name": "Sayaji Hotel",
+      "category": "Premium",
+      "cost": 8500,
+      "rating": 4.7
+    },
+    {
+      "name": "Marriott Indore",
+      "category": "Luxury",
+      "cost": 18000,
+      "rating": 4.9
+    }
+  ],
+  "Trichy": [
+    {
+      "name": "Hotel Femina",
+      "category": "Budget",
+      "cost": 1800,
+      "rating": 4.0
+    },
+    {
+      "name": "Sangam Hotel",
+      "category": "Mid-range",
+      "cost": 4000,
+      "rating": 4.3
+    },
+    {
+      "name": "Courtyard by Marriott Trichy",
+      "category": "Premium",
+      "cost": 8000,
+      "rating": 4.7
+    },
+    {
+      "name": "SRM Hotel Trichy",
+      "category": "Luxury",
+      "cost": 14000,
+      "rating": 4.8
+    }
+  ],
+  "Varanasi": [
+    {
+      "name": "Hotel Alka",
+      "category": "Budget",
+      "cost": 1800,
+      "rating": 4.1
+    },
+    {
+      "name": "Ramada Plaza Varanasi",
+      "category": "Mid-range",
+      "cost": 4500,
+      "rating": 4.4
+    },
+    {
+      "name": "BrijRama Palace",
+      "category": "Premium",
+      "cost": 9500,
+      "rating": 4.8
+    },
+    {
+      "name": "Taj Ganges",
+      "category": "Luxury",
+      "cost": 18000,
+      "rating": 4.9
+    }
+  ],
+  "Salem": [
+    {
+      "name": "Hotel Cenneys Gateway",
+      "category": "Budget",
+      "cost": 1600,
+      "rating": 4.1
+    },
+    {
+      "name": "Radisson Salem",
+      "category": "Mid-range",
+      "cost": 3600,
+      "rating": 4.4
+    }
+  ]
+}

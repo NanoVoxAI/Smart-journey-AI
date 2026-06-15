@@ -1,0 +1,17 @@
+{
+  "users": [
+    {
+      "user_id": "DEMO_USER",
+      "emergency_contacts": [
+        {
+          "name": "Emergency Contact 1",
+          "phone": "+91XXXXXXXXXX"
+        },
+        {
+          "name": "Emergency Contact 2",
+          "phone": "+91XXXXXXXXXX"
+        }
+      ]
+    }
+  ]
+}

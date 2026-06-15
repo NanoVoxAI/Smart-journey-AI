@@ -1,0 +1,1294 @@
+{
+  "dataset_type": "synthetic_hackathon_demo",
+  "disclaimer": "Station connections and travel times are synthetic and created only for software testing and hackathon demonstration. They are not official railway schedules.",
+  "station_count": 56,
+  "stations": [
+    {
+      "station_id": "STN_NDLS",
+      "city": "Delhi",
+      "station_name": "New Delhi Railway Station",
+      "station_code": "NDLS",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Gurugram Railway Station",
+          "station_code": "GGN",
+          "city": "Gurugram",
+          "travel_minutes": 55,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "Ghaziabad Junction",
+          "station_code": "GZB",
+          "city": "Noida",
+          "travel_minutes": 110,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "Agra Cantt",
+          "station_code": "AGC",
+          "city": "Agra",
+          "travel_minutes": 90,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "Chandigarh Junction",
+          "station_code": "CDG",
+          "city": "Chandigarh",
+          "travel_minutes": 55,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "Shimla Railway Station",
+          "station_code": "SML",
+          "city": "Shimla",
+          "travel_minutes": 130,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_CSMT",
+      "city": "Mumbai",
+      "station_name": "Chhatrapati Shivaji Maharaj Terminus",
+      "station_code": "CSMT",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Pune Junction",
+          "station_code": "PUNE",
+          "city": "Pune",
+          "travel_minutes": 90,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "Surat Railway Station",
+          "station_code": "ST",
+          "city": "Surat",
+          "travel_minutes": 110,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_SBC",
+      "city": "Bangalore",
+      "station_name": "KSR Bengaluru City Junction",
+      "station_code": "SBC",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Mysuru Junction",
+          "station_code": "MYS",
+          "city": "Mysore",
+          "travel_minutes": 130,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "Salem Junction",
+          "station_code": "SA",
+          "city": "Salem",
+          "travel_minutes": 110,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_MAS",
+      "city": "Chennai",
+      "station_name": "Chennai Central",
+      "station_code": "MAS",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Salem Junction",
+          "station_code": "SA",
+          "city": "Salem",
+          "travel_minutes": 110,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "Tiruchirappalli Junction",
+          "station_code": "TPJ",
+          "city": "Tiruchirappalli",
+          "travel_minutes": 55,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_HWH",
+      "city": "Kolkata",
+      "station_name": "Howrah Junction",
+      "station_code": "HWH",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Tatanagar Junction",
+          "station_code": "TATA",
+          "city": "Jamshedpur",
+          "travel_minutes": 75,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "Guwahati Railway Station",
+          "station_code": "GHY",
+          "city": "Guwahati",
+          "travel_minutes": 55,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_SC",
+      "city": "Hyderabad",
+      "station_name": "Secunderabad Junction",
+      "station_code": "SC",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Warangal Railway Station",
+          "station_code": "WL",
+          "city": "Warangal",
+          "travel_minutes": 55,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "Nagpur Junction",
+          "station_code": "NGP",
+          "city": "Nagpur",
+          "travel_minutes": 130,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_PUNE",
+      "city": "Pune",
+      "station_name": "Pune Junction",
+      "station_code": "PUNE",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Chhatrapati Shivaji Maharaj Terminus",
+          "station_code": "CSMT",
+          "city": "Mumbai",
+          "travel_minutes": 110,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "Nashik Road",
+          "station_code": "NK",
+          "city": "Nashik",
+          "travel_minutes": 45,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_ADI",
+      "city": "Ahmedabad",
+      "station_name": "Ahmedabad Junction",
+      "station_code": "ADI",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Vadodara Junction",
+          "station_code": "BRC",
+          "city": "Vadodara",
+          "travel_minutes": 110,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "Rajkot Junction",
+          "station_code": "RJT",
+          "city": "Rajkot",
+          "travel_minutes": 65,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_JP",
+      "city": "Jaipur",
+      "station_name": "Jaipur Junction",
+      "station_code": "JP",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Gurugram Railway Station",
+          "station_code": "GGN",
+          "city": "Gurugram",
+          "travel_minutes": 55,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "Jodhpur Junction",
+          "station_code": "JU",
+          "city": "Jodhpur",
+          "travel_minutes": 65,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_ST",
+      "city": "Surat",
+      "station_name": "Surat Railway Station",
+      "station_code": "ST",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Chhatrapati Shivaji Maharaj Terminus",
+          "station_code": "CSMT",
+          "city": "Mumbai",
+          "travel_minutes": 130,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "Vadodara Junction",
+          "station_code": "BRC",
+          "city": "Vadodara",
+          "travel_minutes": 65,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_LKO",
+      "city": "Lucknow",
+      "station_name": "Lucknow Charbagh",
+      "station_code": "LKO",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Kanpur Central",
+          "station_code": "CNB",
+          "city": "Kanpur",
+          "travel_minutes": 75,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "Varanasi Junction",
+          "station_code": "BSB",
+          "city": "Varanasi",
+          "travel_minutes": 90,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_CNB",
+      "city": "Kanpur",
+      "station_name": "Kanpur Central",
+      "station_code": "CNB",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Agra Cantt",
+          "station_code": "AGC",
+          "city": "Agra",
+          "travel_minutes": 55,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "Lucknow Charbagh",
+          "station_code": "LKO",
+          "city": "Lucknow",
+          "travel_minutes": 65,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_NGP",
+      "city": "Nagpur",
+      "station_name": "Nagpur Junction",
+      "station_code": "NGP",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Secunderabad Junction",
+          "station_code": "SC",
+          "city": "Hyderabad",
+          "travel_minutes": 45,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "Bhopal Junction",
+          "station_code": "BPL",
+          "city": "Bhopal",
+          "travel_minutes": 45,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "Raipur Junction",
+          "station_code": "R",
+          "city": "Raipur",
+          "travel_minutes": 45,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_INDB",
+      "city": "Indore",
+      "station_name": "Indore Junction",
+      "station_code": "INDB",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Bhopal Junction",
+          "station_code": "BPL",
+          "city": "Bhopal",
+          "travel_minutes": 65,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_BPL",
+      "city": "Bhopal",
+      "station_name": "Bhopal Junction",
+      "station_code": "BPL",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Nagpur Junction",
+          "station_code": "NGP",
+          "city": "Nagpur",
+          "travel_minutes": 55,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "Indore Junction",
+          "station_code": "INDB",
+          "city": "Indore",
+          "travel_minutes": 55,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_PNBE",
+      "city": "Patna",
+      "station_name": "Patna Junction",
+      "station_code": "PNBE",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Varanasi Junction",
+          "station_code": "BSB",
+          "city": "Varanasi",
+          "travel_minutes": 75,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_RNC",
+      "city": "Ranchi",
+      "station_name": "Ranchi Junction",
+      "station_code": "RNC",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Tatanagar Junction",
+          "station_code": "TATA",
+          "city": "Jamshedpur",
+          "travel_minutes": 55,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "Bhubaneswar Railway Station",
+          "station_code": "BBS",
+          "city": "Bhubaneswar",
+          "travel_minutes": 130,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_BBS",
+      "city": "Bhubaneswar",
+      "station_name": "Bhubaneswar Railway Station",
+      "station_code": "BBS",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Ranchi Junction",
+          "station_code": "RNC",
+          "city": "Ranchi",
+          "travel_minutes": 45,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_GHY",
+      "city": "Guwahati",
+      "station_name": "Guwahati Railway Station",
+      "station_code": "GHY",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Howrah Junction",
+          "station_code": "HWH",
+          "city": "Kolkata",
+          "travel_minutes": 45,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_CDG",
+      "city": "Chandigarh",
+      "station_name": "Chandigarh Junction",
+      "station_code": "CDG",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Dehradun Railway Station",
+          "station_code": "DDN",
+          "city": "Dehradun",
+          "travel_minutes": 45,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "Ludhiana Junction",
+          "station_code": "LDH",
+          "city": "Ludhiana",
+          "travel_minutes": 110,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "New Delhi Railway Station",
+          "station_code": "NDLS",
+          "city": "Delhi",
+          "travel_minutes": 45,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_DDN",
+      "city": "Dehradun",
+      "station_name": "Dehradun Railway Station",
+      "station_code": "DDN",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Meerut City Junction",
+          "station_code": "MTC",
+          "city": "Meerut",
+          "travel_minutes": 90,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "Chandigarh Junction",
+          "station_code": "CDG",
+          "city": "Chandigarh",
+          "travel_minutes": 130,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_ASR",
+      "city": "Amritsar",
+      "station_name": "Amritsar Junction",
+      "station_code": "ASR",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Ludhiana Junction",
+          "station_code": "LDH",
+          "city": "Ludhiana",
+          "travel_minutes": 55,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_LDH",
+      "city": "Ludhiana",
+      "station_name": "Ludhiana Junction",
+      "station_code": "LDH",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Amritsar Junction",
+          "station_code": "ASR",
+          "city": "Amritsar",
+          "travel_minutes": 65,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "Chandigarh Junction",
+          "station_code": "CDG",
+          "city": "Chandigarh",
+          "travel_minutes": 90,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_JU",
+      "city": "Jodhpur",
+      "station_name": "Jodhpur Junction",
+      "station_code": "JU",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Jaipur Junction",
+          "station_code": "JP",
+          "city": "Jaipur",
+          "travel_minutes": 75,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "Udaipur City Railway Station",
+          "station_code": "UDZ",
+          "city": "Udaipur",
+          "travel_minutes": 75,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_UDZ",
+      "city": "Udaipur",
+      "station_name": "Udaipur City Railway Station",
+      "station_code": "UDZ",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Jodhpur Junction",
+          "station_code": "JU",
+          "city": "Jodhpur",
+          "travel_minutes": 90,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_BRC",
+      "city": "Vadodara",
+      "station_name": "Vadodara Junction",
+      "station_code": "BRC",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Surat Railway Station",
+          "station_code": "ST",
+          "city": "Surat",
+          "travel_minutes": 75,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "Ahmedabad Junction",
+          "station_code": "ADI",
+          "city": "Ahmedabad",
+          "travel_minutes": 90,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_RJT",
+      "city": "Rajkot",
+      "station_name": "Rajkot Junction",
+      "station_code": "RJT",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Ahmedabad Junction",
+          "station_code": "ADI",
+          "city": "Ahmedabad",
+          "travel_minutes": 75,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_NK",
+      "city": "Nashik",
+      "station_name": "Nashik Road",
+      "station_code": "NK",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Pune Junction",
+          "station_code": "PUNE",
+          "city": "Pune",
+          "travel_minutes": 55,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "Aurangabad Railway Station",
+          "station_code": "AWB",
+          "city": "Aurangabad",
+          "travel_minutes": 110,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_AWB",
+      "city": "Aurangabad",
+      "station_name": "Aurangabad Railway Station",
+      "station_code": "AWB",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Nashik Road",
+          "station_code": "NK",
+          "city": "Nashik",
+          "travel_minutes": 130,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_MAO",
+      "city": "Goa",
+      "station_name": "Madgaon Junction",
+      "station_code": "MAO",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Mangaluru Central",
+          "station_code": "MAQ",
+          "city": "Mangalore",
+          "travel_minutes": 130,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_MYS",
+      "city": "Mysore",
+      "station_name": "Mysuru Junction",
+      "station_code": "MYS",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "KSR Bengaluru City Junction",
+          "station_code": "SBC",
+          "city": "Bangalore",
+          "travel_minutes": 45,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "Mangaluru Central",
+          "station_code": "MAQ",
+          "city": "Mangalore",
+          "travel_minutes": 75,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_MAQ",
+      "city": "Mangalore",
+      "station_name": "Mangaluru Central",
+      "station_code": "MAQ",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Mysuru Junction",
+          "station_code": "MYS",
+          "city": "Mysore",
+          "travel_minutes": 90,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "Kozhikode Railway Station",
+          "station_code": "CLT",
+          "city": "Kozhikode",
+          "travel_minutes": 90,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "Madgaon Junction",
+          "station_code": "MAO",
+          "city": "Goa",
+          "travel_minutes": 110,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_CBE",
+      "city": "Coimbatore",
+      "station_name": "Coimbatore Junction",
+      "station_code": "CBE",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Tiruppur Railway Station",
+          "station_code": "TUP",
+          "city": "Tiruppur",
+          "travel_minutes": 45,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "Pollachi Junction",
+          "station_code": "POY",
+          "city": "Pollachi",
+          "travel_minutes": 110,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "Salem Junction",
+          "station_code": "SA",
+          "city": "Salem",
+          "travel_minutes": 110,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "Ernakulam Junction",
+          "station_code": "ERS",
+          "city": "Kochi",
+          "travel_minutes": 45,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_MDU",
+      "city": "Madurai",
+      "station_name": "Madurai Junction",
+      "station_code": "MDU",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Tiruchirappalli Junction",
+          "station_code": "TPJ",
+          "city": "Tiruchirappalli",
+          "travel_minutes": 65,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "Thiruvananthapuram Central",
+          "station_code": "TVC",
+          "city": "Thiruvananthapuram",
+          "travel_minutes": 130,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_SA",
+      "city": "Salem",
+      "station_name": "Salem Junction",
+      "station_code": "SA",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Chennai Central",
+          "station_code": "MAS",
+          "city": "Chennai",
+          "travel_minutes": 130,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "Erode Junction",
+          "station_code": "ED",
+          "city": "Erode",
+          "travel_minutes": 130,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "KSR Bengaluru City Junction",
+          "station_code": "SBC",
+          "city": "Bangalore",
+          "travel_minutes": 130,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "Coimbatore Junction",
+          "station_code": "CBE",
+          "city": "Coimbatore",
+          "travel_minutes": 90,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_TPJ",
+      "city": "Tiruchirappalli",
+      "station_name": "Tiruchirappalli Junction",
+      "station_code": "TPJ",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Chennai Central",
+          "station_code": "MAS",
+          "city": "Chennai",
+          "travel_minutes": 65,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "Madurai Junction",
+          "station_code": "MDU",
+          "city": "Madurai",
+          "travel_minutes": 55,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_ERS",
+      "city": "Kochi",
+      "station_name": "Ernakulam Junction",
+      "station_code": "ERS",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Coimbatore Junction",
+          "station_code": "CBE",
+          "city": "Coimbatore",
+          "travel_minutes": 55,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "Kozhikode Railway Station",
+          "station_code": "CLT",
+          "city": "Kozhikode",
+          "travel_minutes": 65,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_TVC",
+      "city": "Thiruvananthapuram",
+      "station_name": "Thiruvananthapuram Central",
+      "station_code": "TVC",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Madurai Junction",
+          "station_code": "MDU",
+          "city": "Madurai",
+          "travel_minutes": 45,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_CLT",
+      "city": "Kozhikode",
+      "station_name": "Kozhikode Railway Station",
+      "station_code": "CLT",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Ernakulam Junction",
+          "station_code": "ERS",
+          "city": "Kochi",
+          "travel_minutes": 75,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "Mangaluru Central",
+          "station_code": "MAQ",
+          "city": "Mangalore",
+          "travel_minutes": 75,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_BZA",
+      "city": "Vijayawada",
+      "station_name": "Vijayawada Junction",
+      "station_code": "BZA",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Warangal Railway Station",
+          "station_code": "WL",
+          "city": "Warangal",
+          "travel_minutes": 110,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "Visakhapatnam Railway Station",
+          "station_code": "VSKP",
+          "city": "Visakhapatnam",
+          "travel_minutes": 55,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_VSKP",
+      "city": "Visakhapatnam",
+      "station_name": "Visakhapatnam Railway Station",
+      "station_code": "VSKP",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Vijayawada Junction",
+          "station_code": "BZA",
+          "city": "Vijayawada",
+          "travel_minutes": 65,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_WL",
+      "city": "Warangal",
+      "station_name": "Warangal Railway Station",
+      "station_code": "WL",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Secunderabad Junction",
+          "station_code": "SC",
+          "city": "Hyderabad",
+          "travel_minutes": 65,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "Vijayawada Junction",
+          "station_code": "BZA",
+          "city": "Vijayawada",
+          "travel_minutes": 90,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_TPTY",
+      "city": "Tirupati",
+      "station_name": "Tirupati Railway Station",
+      "station_code": "TPTY",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": []
+    },
+    {
+      "station_id": "STN_R",
+      "city": "Raipur",
+      "station_name": "Raipur Junction",
+      "station_code": "R",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Nagpur Junction",
+          "station_code": "NGP",
+          "city": "Nagpur",
+          "travel_minutes": 130,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_TATA",
+      "city": "Jamshedpur",
+      "station_name": "Tatanagar Junction",
+      "station_code": "TATA",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Howrah Junction",
+          "station_code": "HWH",
+          "city": "Kolkata",
+          "travel_minutes": 90,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "Ranchi Junction",
+          "station_code": "RNC",
+          "city": "Ranchi",
+          "travel_minutes": 45,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_BSB",
+      "city": "Varanasi",
+      "station_name": "Varanasi Junction",
+      "station_code": "BSB",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Lucknow Charbagh",
+          "station_code": "LKO",
+          "city": "Lucknow",
+          "travel_minutes": 110,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "Patna Junction",
+          "station_code": "PNBE",
+          "city": "Patna",
+          "travel_minutes": 65,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_AGC",
+      "city": "Agra",
+      "station_name": "Agra Cantt",
+      "station_code": "AGC",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "New Delhi Railway Station",
+          "station_code": "NDLS",
+          "city": "Delhi",
+          "travel_minutes": 110,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "Kanpur Central",
+          "station_code": "CNB",
+          "city": "Kanpur",
+          "travel_minutes": 45,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_MTC",
+      "city": "Meerut",
+      "station_name": "Meerut City Junction",
+      "station_code": "MTC",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Ghaziabad Junction",
+          "station_code": "GZB",
+          "city": "Noida",
+          "travel_minutes": 55,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "Dehradun Railway Station",
+          "station_code": "DDN",
+          "city": "Dehradun",
+          "travel_minutes": 75,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_GZB",
+      "city": "Noida",
+      "station_name": "Ghaziabad Junction",
+      "station_code": "GZB",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "New Delhi Railway Station",
+          "station_code": "NDLS",
+          "city": "Delhi",
+          "travel_minutes": 130,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "Meerut City Junction",
+          "station_code": "MTC",
+          "city": "Meerut",
+          "travel_minutes": 45,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_GGN",
+      "city": "Gurugram",
+      "station_name": "Gurugram Railway Station",
+      "station_code": "GGN",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "New Delhi Railway Station",
+          "station_code": "NDLS",
+          "city": "Delhi",
+          "travel_minutes": 65,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "Jaipur Junction",
+          "station_code": "JP",
+          "city": "Jaipur",
+          "travel_minutes": 45,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_SINA",
+      "city": "Srinagar",
+      "station_name": "Srinagar Railway Station",
+      "station_code": "SINA",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Jammu Tawi",
+          "station_code": "JAT",
+          "city": "Jammu",
+          "travel_minutes": 65,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_JAT",
+      "city": "Jammu",
+      "station_name": "Jammu Tawi",
+      "station_code": "JAT",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Srinagar Railway Station",
+          "station_code": "SINA",
+          "city": "Srinagar",
+          "travel_minutes": 55,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_SML",
+      "city": "Shimla",
+      "station_name": "Shimla Railway Station",
+      "station_code": "SML",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "New Delhi Railway Station",
+          "station_code": "NDLS",
+          "city": "Delhi",
+          "travel_minutes": 45,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_ED",
+      "city": "Erode",
+      "station_name": "Erode Junction",
+      "station_code": "ED",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Salem Junction",
+          "station_code": "SA",
+          "city": "Salem",
+          "travel_minutes": 45,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "Tiruppur Railway Station",
+          "station_code": "TUP",
+          "city": "Tiruppur",
+          "travel_minutes": 75,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_TUP",
+      "city": "Tiruppur",
+      "station_name": "Tiruppur Railway Station",
+      "station_code": "TUP",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Erode Junction",
+          "station_code": "ED",
+          "city": "Erode",
+          "travel_minutes": 90,
+          "food_delivery_available": true
+        },
+        {
+          "station_name": "Coimbatore Junction",
+          "station_code": "CBE",
+          "city": "Coimbatore",
+          "travel_minutes": 130,
+          "food_delivery_available": true
+        }
+      ]
+    },
+    {
+      "station_id": "STN_POY",
+      "city": "Pollachi",
+      "station_name": "Pollachi Junction",
+      "station_code": "POY",
+      "food_delivery_available": true,
+      "platform_delivery_supported": true,
+      "next_stations": [
+        {
+          "station_name": "Coimbatore Junction",
+          "station_code": "CBE",
+          "city": "Coimbatore",
+          "travel_minutes": 130,
+          "food_delivery_available": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "flight": [
+    {
+    "operator": "SpiceJet",
+    "flight_no": "SG-321",
+    "departure_time": "06:15 AM",
+    "arrival_time": "07:15 AM",
+    "price_multiplier": 0.90
+    },
+    {
+    "operator": "Akasa Air",
+    "flight_no": "QP-110",
+    "departure_time": "08:30 AM",
+    "arrival_time": "09:30 AM",
+    "price_multiplier": 0.95
+    },
+    {
+    "operator": "IndiGo",
+    "flight_no": "6E-2345",
+    "departure_time": "11:20 AM",
+    "arrival_time": "12:20 PM",
+    "price_multiplier": 1.00
+    },
+    {
+    "operator": "Air India",
+    "flight_no": "AI-642",
+    "departure_time": "03:45 PM",
+    "arrival_time": "04:45 PM",
+    "price_multiplier": 1.15
+    },
+    {
+    "operator": "Vistara",
+    "flight_no": "UK-955",
+    "departure_time": "07:10 PM",
+    "arrival_time": "08:10 PM",
+    "price_multiplier": 1.20
+    }
+  ],
+
+  "train": [
+    {
+    "train_name": "Howrah Mail",
+    "train_no": "12809",
+    "departure_time": "05:45 AM",
+    "arrival_time": "02:45 PM",
+    "price_multiplier": 0.90
+    },
+    {
+    "train_name": "Tamil Nadu Express",
+    "train_no": "12621",
+    "departure_time": "07:15 AM",
+    "arrival_time": "04:15 PM",
+    "price_multiplier": 1.00
+    },
+    {
+    "train_name": "Karnataka Express",
+    "train_no": "12627",
+    "departure_time": "09:00 AM",
+    "arrival_time": "06:00 PM",
+    "price_multiplier": 1.05
+    },
+    {
+    "train_name": "Duronto Express",
+    "train_no": "12213",
+    "departure_time": "11:30 AM",
+    "arrival_time": "08:30 PM",
+    "price_multiplier": 1.15
+    },
+    {
+    "train_name": "Shatabdi Express",
+    "train_no": "12009",
+    "departure_time": "02:00 PM",
+    "arrival_time": "11:00 PM",
+    "price_multiplier": 1.20
+    },
+    {
+    "train_name": "Rajdhani Express",
+    "train_no": "12951",
+    "departure_time": "08:15 PM",
+    "arrival_time": "05:15 AM",
+    "price_multiplier": 1.30
+    }
+  ],
+
+  "bus": [
+    {
+    "operator": "A1 Travels",
+    "bus_type": "AC Sleeper",
+    "departure_time": "06:00 AM",
+    "arrival_time": "01:00 PM",
+    "price_multiplier": 0.90
+    },
+    {
+    "operator": "Parveen Travels",
+    "bus_type": "AC Seater",
+    "departure_time": "09:00 AM",
+    "arrival_time": "04:00 PM",
+    "price_multiplier": 1.00
+    },
+    {
+    "operator": "KPN Travels",
+    "bus_type": "AC Sleeper",
+    "departure_time": "12:00 PM",
+    "arrival_time": "07:00 PM",
+    "price_multiplier": 1.05
+    },
+    {
+    "operator": "SRS Travels",
+    "bus_type": "Volvo AC",
+    "departure_time": "04:00 PM",
+    "arrival_time": "11:00 PM",
+    "price_multiplier": 1.10
+    },
+    {
+    "operator": "Orange Tours & Travels",
+    "bus_type": "AC Sleeper",
+    "departure_time": "08:30 PM",
+    "arrival_time": "05:30 AM",
+    "price_multiplier": 1.15
+    },
+    {
+    "operator": "Hindusthan Travels",
+    "bus_type": "Volvo Multi Axle",
+    "departure_time": "10:00 PM",
+    "arrival_time": "07:00 AM",
+    "price_multiplier": 1.25
+    }
+  ]
+}
